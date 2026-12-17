@@ -133,7 +133,11 @@ A **Kisan Call Centre advisor or KVK extension worker** taking a call. The farme
 
    Both settings are chosen on calibration questions only.
 6. **Route to:** a vote of the closest past calls suggests the query type and the likely crop. Only records that clear the cut-off vote, at least 3 of them; otherwise no route is suggested. It stays inside the state and crop filters.
-7. **Read it in your script:** when an answer is in a script the reader may not know, the app shows the closest record in the question's own script, but only one with the same crop and query type and a similarity of at least 0.90. It is a separate real record, not a translation.
+7. **Every answer in the reader's language, with no translation model:**
+   - **What to do:** the top expert answer leads the results in a highlighted box headed in the reader's language.
+   - **In your letters:** an answer written in another Indian script is shown in the reader's own letters. Indian scripts share one Unicode layout, so `src/kisan_smriti/script_convert.py` rewrites Gujarati as Telugu (or any pair, or as English letters) with fixed tables. A fixed list swaps common farm words (spray, water, seed, crop, fertiliser, control, days, and) into the reader's language. Chemical names, doses and units carry over unchanged. It is labelled "the original answer, written in your letters", and the original is one tap away. It is not a translation: the remaining words stay in the original language.
+   - **A real answer in your language:** Param 2 Embedding finds the closest record whose answer was written in the reader's own script, only with the same crop and query type and a similarity of at least 0.90. We checked lower cut-offs: at 0.85, matches were often different advice for the same crop (another chemical or dose), so they are not shown as equivalent. It is labelled as a separate answer to compare.
+   - **Read aloud:** a speaker button on every answer uses the browser's built-in speech voice for the reader's language (Hindi, Telugu, Tamil, …). The app makes no call for it; if the device has no voice for that language, the button says so.
 8. **What farmers ask:** a map of 40 topics in the archive, each named by the real record at its centre.
 9. **Crop names and problem choices.** A single detected crop moves its cards ahead of cards for other crops. The dictionary combines archive word counts with a curated name list. When two or three groups have enough close matches and their leading scores are close, **Which problem is it?** shows copied call summaries and a click puts that group's cards first.
 10. **Advice audit.** Filter by crop, state or finding. The tab shows full original answers, state, date, script and the copied lines behind each finding. Groups use stored vectors and a same-crop similarity floor. Dose comparisons require distinct answers with the same chemical, stated formulation strength and application basis. Ban findings use the record's crop, category and date and link to the applicable PPQS item.
@@ -158,6 +162,8 @@ It **never writes new text.** Everything shown is a real KCC record. Phone numbe
 | `evaluation/run.py`, `evaluation/export_outputs.py`, `evaluation/make_blind_set.py`, `evaluation/summary_view.py`, `src/scripts/snapshot_grown.py`, `apply_filters.py`, `build_topics.py` | evaluation and index upkeep | nothing: stored vectors only (`OFFLINE=1`) | none |
 | `src/scripts/build_audit.py`, Advice audit tab, `evaluation/audit_check.py` | build, view and review the advice audit | nothing | none |
 | `crops.py`, problem choices, `evaluation/search_calibration.py` | ordering and calibration from archive text and stored vectors | nothing new | none |
+| `src/kisan_smriti/script_convert.py` and `warnings_i18n.py` ("in your language") | every answer and safety note shown to a reader | nothing: fixed Unicode letter tables, a fixed farm-word list and hand-written safety sentences in 9 languages | none |
+| "Read aloud" button (`read_aloud` in `src/app/main.py`) | when the visitor presses it | nothing from the app: the visitor's own browser speaks the shown text with its built-in Web Speech API voice | none called by the app |
 
 Param 2 Embedding is the sole model. TF-IDF and BM25 are keyword matching. Baselines run only in the evaluation, never in the app.
 - Script detection is a Unicode-range lookup.

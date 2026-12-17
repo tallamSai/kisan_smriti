@@ -157,6 +157,11 @@ div[class*="st-key-card-"]:hover {{ border-color: rgba(22,33,27,.28) !important;
   font-family: var(--mono); font-size: .7rem; letter-spacing: .03em; color: var(--ink-3); }}
 .ks-meta i {{ font-style: normal; color: var(--ink-2); }}
 
+/* what to do */
+.ks-todo {{ border: 2px solid var(--field-2); background: rgba(18,49,158,.04); padding: 1.2rem 1.4rem; margin: .4rem 0 .6rem; }}
+.ks-todo-h {{ font-family: var(--mono); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--field-2); font-weight: 600; margin-bottom: .5rem; }}
+.ks-todo-src {{ font-family: var(--mono); font-size: .7rem; color: var(--ink-3); margin-top: .7rem; }}
+
 /* summary line */
 .ks-summary {{ display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem 1.4rem; margin: .6rem 0 1.2rem; padding: 1.2rem 0;
   border-top: 1px solid var(--ink); border-bottom: 1px solid var(--line); animation: rise .7s var(--ease) both; }}

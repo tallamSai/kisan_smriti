@@ -51,6 +51,8 @@ from datetime import date as _date
 # the notice only asks the reader to confirm current registration before repeating advice.
 from kisan_smriti.safety import pesticides_to_check, status as pest_status  # noqa: E402
 from kisan_smriti.data import live_request  # noqa: E402
+from kisan_smriti.script_convert import LANG_NAME, convert, script_of  # noqa: E402
+from kisan_smriti.warnings_i18n import note as note_in  # noqa: E402
 
 
 def _esc(text) -> str:
@@ -70,59 +72,189 @@ def match_badge(score: float) -> str:
     return "<span class='ks-badge ks-weak'>Weak match</span>"
 
 
-def pesticide_notes(text: str) -> list[tuple[str, str]]:
-    """One note per status, from the official PPQS list (31.03.2024); see kisan_smriti.safety."""
-    chems = pesticides_to_check(text)
-    banned = [c for c in chems if pest_status(c) == "banned"]
-    restricted = [f"{c} ({pest_status(c)[12:]})" for c in chems if pest_status(c).startswith("restricted")]
-    other = [c for c in chems if pest_status(c) == "check"]
-    out = []
-    if banned:
-        out.append(("error", f"**Banned.** Mentions **{', '.join(banned)}**, which is **banned in India** "
-                             "(PPQS list, 31 Mar 2024). Do not use or advise it."))
-    if restricted:
-        out.append(("warning", f"**Restricted.** Mentions **{'; '.join(restricted)}**: allowed only for limited use "
-                               "(PPQS list, 31 Mar 2024)."))
-    if other:
-        out.append(("warning", f"**Check first.** Mentions **{', '.join(other)}**: check it is still registered for this "
-                               "crop before using it."))
-    return out
-
-
-def record_notes(r) -> list[tuple[str, str]]:
-    """The same age and pesticide checks for every record shown, whatever its role on the page."""
+def _record_checks(r) -> tuple[int | None, list[str], list[tuple[str, str]], list[str]]:
+    """(age in years if 5 or more, banned, restricted (name, detail), check-first) for one record."""
     year = str(r.get("CreatedOn", ""))[:4]
     age = _date.today().year - int(year) if year.isdigit() else None
-    notes = ([("info", f"This answer is {age} years old. Check it still applies today.")]
-             if age is not None and age >= 5 else [])
-    return notes + pesticide_notes(r["KccAns"])
+    chems = pesticides_to_check(r["KccAns"])
+    banned = [c for c in chems if pest_status(c) == "banned"]
+    restricted = [(c, pest_status(c)[12:]) for c in chems if pest_status(c).startswith("restricted")]
+    other = [c for c in chems if pest_status(c) == "check"]
+    return (age if age is not None and age >= 5 else None), banned, restricted, other
+
+
+def local_notes(r, reader: str | None) -> list[str]:
+    """The same checks as pre-written sentences in the reader's language (empty if none exist)."""
+    age, banned, restricted, other = _record_checks(r)
+    out = [note_in("old", reader, n=age)] if age else []
+    if banned:
+        out.append(note_in("banned", reader, chem=", ".join(banned)))
+    if restricted:
+        out.append(note_in("restricted", reader, chem=", ".join(c for c, _ in restricted)))
+    if other:
+        out.append(note_in("check", reader, chem=", ".join(other)))
+    return [x for x in out if x]
+
+
+def record_notes(r, reader: str | None = None) -> list[tuple[str, str]]:
+    """Age and official pesticide notes for every record shown, in the reader's language first."""
+    age, banned, restricted, other = _record_checks(r)
+    out = []
+    if age:
+        out.append(("info", "old", f"This answer is {age} years old. Check it still applies today.",
+                    note_in("old", reader, n=age)))
+    if banned:
+        out.append(("error", "banned", f"**Banned.** Mentions **{', '.join(banned)}**, which is **banned in India** "
+                                       "(PPQS list, 31 Mar 2024). Do not use or advise it.",
+                    note_in("banned", reader, chem=", ".join(banned))))
+    if restricted:
+        detail = "; ".join(f"{c} ({d})" for c, d in restricted)
+        out.append(("warning", "restricted", f"**Restricted.** Mentions **{detail}**: allowed only for limited use "
+                                             "(PPQS list, 31 Mar 2024).",
+                    note_in("restricted", reader, chem=", ".join(c for c, _ in restricted))))
+    if other:
+        out.append(("warning", "check", f"**Check first.** Mentions **{', '.join(other)}**: check it is still "
+                                        "registered for this crop before using it.",
+                    note_in("check", reader, chem=", ".join(other))))
+    return [(kind, f"**{_md(local)}**\n\n{english}" if local else english) for kind, _, english, local in out]
+
+
+def _md(text: str) -> str:
+    """Pre-written note text is safe, but keep Markdown from reading its punctuation as markup."""
+    return text.replace("*", "\\*").replace("_", "\\_")
 
 
 def show_note(kind: str, text: str) -> None:
     {"error": st.error, "warning": st.warning}.get(kind, st.info)(text)
 
 
+# Script -> BCP-47 language for the browser's own speech voice (Devanagari read as Hindi).
+SPEECH_LANG = {"Telu": "te-IN", "Taml": "ta-IN", "Knda": "kn-IN", "Gujr": "gu-IN", "Guru": "pa-IN",
+               "Beng": "bn-IN", "Orya": "or-IN", "Mlym": "ml-IN", "Deva": "hi-IN", "Arab": "ur-IN",
+               "Latn": "en-IN"}
+
+
+def read_aloud(text: str, script: str, key: str) -> None:
+    """A speaker button that uses the browser's built-in speech (Web Speech API).
+
+    Not a model call by this app: no request leaves the app, the visitor's browser or device
+    speaks the text with whatever voice it has installed for that language.
+    """
+    import json
+    import streamlit.components.v1 as components
+
+    lang = SPEECH_LANG.get(script, "en-IN")
+    name = {"te-IN": "Telugu", "ta-IN": "Tamil", "kn-IN": "Kannada", "gu-IN": "Gujarati", "pa-IN": "Punjabi",
+            "bn-IN": "Bengali", "or-IN": "Odia", "ml-IN": "Malayalam", "hi-IN": "Hindi", "ur-IN": "Urdu",
+            "en-IN": "English"}[lang]
+    payload = json.dumps({"text": text, "lang": lang, "name": name}).replace("</", "<\\/")
+    components.html(f"""
+<div style="font-family:system-ui,sans-serif;display:flex;align-items:center;gap:.6rem;flex-wrap:wrap">
+  <button id="b" style="font:inherit;font-size:.95rem;padding:.45rem 1rem;border-radius:99rem;border:1px solid #1B48E8;
+    background:#fff;color:#1B48E8;cursor:pointer">🔊 Read aloud</button>
+  <span id="n" style="font-size:.8rem;color:#555"></span>
+</div>
+<script>
+const d = {payload};
+const synth = window.speechSynthesis, b = document.getElementById("b"), n = document.getElementById("n");
+function voice() {{
+  const vs = synth ? synth.getVoices() : [];
+  return vs.find(v => v.lang.toLowerCase() === d.lang.toLowerCase())
+      || vs.find(v => v.lang.toLowerCase().startsWith(d.lang.slice(0, 2)));
+}}
+function note() {{
+  if (!synth) {{ n.textContent = "This browser cannot read aloud."; b.disabled = true; return; }}
+  if (synth.getVoices().length && !voice())
+    n.textContent = "No " + d.name + " voice on this device: add one in your phone or computer speech settings.";
+  else n.textContent = "";
+}}
+if (synth) {{ synth.onvoiceschanged = note; }}
+note();
+b.onclick = () => {{
+  if (!synth) return;
+  if (synth.speaking) {{ synth.cancel(); b.textContent = "🔊 Read aloud"; return; }}
+  const u = new SpeechSynthesisUtterance(d.text);
+  u.lang = d.lang; const v = voice(); if (v) u.voice = v; u.rate = 0.9;
+  u.onend = u.onerror = () => {{ b.textContent = "🔊 Read aloud"; }};
+  b.textContent = "⏹ Stop"; synth.speak(u);
+}};
+</script>""", height=48)
+
+
+TODO_WORDS = {"Telu": " · ఏమి చేయాలి", "Deva": " · क्या करें", "Taml": " · என்ன செய்ய வேண்டும்",
+              "Knda": " · ಏನು ಮಾಡಬೇಕು", "Gujr": " · શું કરવું", "Guru": " · ਕੀ ਕਰਨਾ ਹੈ", "Beng": " · কী করবেন",
+              "Orya": " · କଣ କରିବେ", "Mlym": " · എന്ത് ചെയ്യണം"}
+
+
+def for_reader(text: str, reader_script: str | None) -> tuple[str, str, str | None]:
+    """(text to show, its script, the original if it was rewritten into the reader's letters). No model."""
+    if not reader_script:
+        return text, script_of(text), None
+    shown, src = convert(text, reader_script)
+    if shown == text:
+        return text, src, None
+    return shown, reader_script, text
+
+
+def what_to_do(hits, reader_script: str) -> None:
+    """Lead with the top expert answer, shown in the reader's own language and letters."""
+    r = hits[0].row
+    shown, shown_script, original = for_reader(str(r["KccAns"]), reader_script)
+    place = ", ".join(x for x in (str(r.get("DistrictName") or "").title(), str(r.get("StateName") or "").title()) if x)
+    st.markdown(
+        f"<div class='ks-todo'><div class='ks-todo-h'>What to do{_esc(TODO_WORDS.get(reader_script, ''))}</div>"
+        f"<div class='ks-answer'>{_esc(shown)}</div>"
+        f"<div class='ks-todo-src'>KCC expert answer · {_esc(r.get('Crop'))} · {_esc(place)} · "
+        f"{_esc(str(r.get('CreatedOn', ''))[:10])}</div></div>",
+        unsafe_allow_html=True)
+    read_aloud(" ".join([shown, *local_notes(r, reader_script)]), shown_script, key=f"todo-{r['rid']}")
+    if original is not None:
+        with st.expander(f"Show the original {LANG_NAME.get(script_of(original), '')} answer"):
+            st.markdown(f"<div class='ks-answer'>{_esc(original)}</div>", unsafe_allow_html=True)
+    for kind, text in record_notes(r, reader_script):
+        show_note(kind, text)
+    if reader_script in LANG_NAME and r["ans_script"] != reader_script:
+        twin = eng.in_script(r["rid"], reader_script)
+        if twin is not None:
+            tr = twin[0]
+            lang = LANG_NAME[reader_script]
+            with st.expander(f"A {lang} KCC expert answered a very similar question"):
+                st.caption(f"A separate real {lang} answer found by Param 2 Embedding: same crop and topic, "
+                           "very close in meaning. Its advice may differ, so compare before using it.")
+                st.markdown(f"<div class='ks-answer'>{_esc(tr['KccAns'])}</div>", unsafe_allow_html=True)
+                read_aloud(" ".join([str(tr["KccAns"]), *local_notes(tr, reader_script)]), tr["ans_script"],
+                           key=f"twin-{tr['rid']}")
+                for kind, text in record_notes(tr, reader_script):
+                    show_note(kind, text)
+
+
 def card(hit, i: int, reader_script: str | None = None) -> None:
     r = hit.row
+    shown, shown_script, original = for_reader(str(r["KccAns"]), reader_script)
     with st.container(border=True, key=f"card-{r['rid']}-{i}"):
         st.markdown(
             f"<div class='ks-card-head'><div class='ks-idx'>{i if i < 100 else i - 100:02d}</div>"
             f"<div class='ks-asked'><b>Farmer asked</b>{_esc(r['QueryText'])}</div>{match_badge(hit.score)}</div>"
-            f"<div class='ks-answer'>{_esc(r['KccAns'])}</div>",
+            f"<div class='ks-answer'>{_esc(shown)}</div>",
             unsafe_allow_html=True)
+        read_aloud(" ".join([shown, *local_notes(r, reader_script)]), shown_script, key=f"say-{r['rid']}-{i}")
+        if original is not None:
+            with st.expander(f"Show the original {LANG_NAME.get(r['ans_script'], '')} answer"):
+                st.markdown(f"<div class='ks-answer'>{_esc(original)}</div>", unsafe_allow_html=True)
         if len(r["KccAns"]) < 40:
             st.caption("This past answer is very short.")
-        for kind, text in record_notes(r):
+        for kind, text in record_notes(r, reader_script):
             show_note(kind, text)
         if reader_script and r["ans_script"] != reader_script:
             twin = eng.in_script(r["rid"], reader_script)
             if twin is not None:
                 tr, ts = twin
-                with st.expander(f"Read a similar answer in {SCRIPT_NAMES.get(reader_script, reader_script)}"):
-                    st.caption("A separate real record that is very close in meaning, not a translation.")
+                with st.expander(f"A {LANG_NAME.get(reader_script, reader_script)} expert's answer to a very similar question"):
+                    st.caption("A separate real record found by Param 2 Embedding, very close in meaning. "
+                               "Its advice may differ, so compare before using it.")
                     st.markdown(f"**{_esc(tr['QueryText'])}**")
                     st.markdown(f"<div class='ks-answer'>{_esc(tr['KccAns'])}</div>", unsafe_allow_html=True)
-                    for kind, text in record_notes(tr):
+                    for kind, text in record_notes(tr, reader_script):
                         show_note(kind, text)
         season = r.get("Season") if r.get("Season") not in ("", "NA", "0", None) else ""
         place = ", ".join(x for x in (r.get("DistrictName", "").title() if r.get("DistrictName") else "",
@@ -413,6 +545,8 @@ with tab_search:
                     choice = st.session_state.get("problem_choice")
                     if choice is not None and choice < len(ans.options):
                         hits = ans.hits_for_option(choice)
+                what_to_do(hits, ans.query_script)
+                st.markdown("<div class='ks-sec'><h3>All matching expert answers</h3></div>", unsafe_allow_html=True)
                 st.caption("These are real answers given earlier to other farmers. Advice from another state or "
                            "season may not fit your field: check with your local agriculture officer before "
                            "buying or spraying anything.")
