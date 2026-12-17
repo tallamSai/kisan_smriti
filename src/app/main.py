@@ -356,9 +356,16 @@ with tab_search:
                 st.warning("This app is in examples-only mode, so it can't search a new question right now. "
                            "Tap one of the examples below the search box instead.")
                 st.stop()
-            except RuntimeError:
-                st.error("The search service didn't respond, so this question could not be searched. "
-                         "Nothing was guessed. Please try again in a minute, or tap one of the examples.")
+            except RuntimeError as err:
+                msg = str(err)
+                if "Set PARAM_API_BASE" in msg or " 401" in msg or " 403" in msg:
+                    # No key here, or the event's API access has ended: new questions can't be embedded.
+                    st.warning("New questions can't be searched right now because this demo's Param 2 Embedding "
+                               "access is not available. Nothing was guessed. Tap one of the 12 examples under the search box: "
+                               "they use stored Param 2 results and still work.")
+                else:
+                    st.error("The search service didn't respond, so this question could not be searched. "
+                             "Nothing was guessed. Please try again in a minute, or tap one of the examples.")
                 st.stop()
 
             if live_request(query):
