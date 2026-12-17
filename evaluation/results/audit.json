@@ -1,0 +1,13 @@
+{
+  "flagged_groups": 178,
+  "dose_conflict_groups": 2,
+  "violation_groups": 176,
+  "violation_answers": 188,
+  "check_before_reuse_answers": 2130,
+  "numeric_crop_records_excluded": 584,
+  "numeric_crop_groups_excluded": 499,
+  "threshold": 0.9,
+  "calibrated": false,
+  "sample_size": 40,
+  "human_precision": "not yet checked"
+}

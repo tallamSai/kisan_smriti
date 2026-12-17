@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Newsreader:opsz,wght@6..72,300;6..72,400&family=Noto+Sans+Devanagari:wght@400;500&display=swap">
+<style>
+:root{--blue:#1B48E8;--navy:#12319E;--ink:#0B0B0F;--orange:#E8853A;font-size:min(calc(100vw/144),11.5px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:transparent;overflow:hidden;font-family:Geist,'Noto Sans Devanagari',system-ui,sans-serif;color:#fff;-webkit-font-smoothing:antialiased}
+.hero{position:relative;height:104rem;overflow:hidden;background:linear-gradient(180deg,#1B48E8 0%,#1B48E8 70%,#2A5BF0 100%)}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+/* nav */
+nav{height:6.6rem;padding:0 1.4rem;display:flex;align-items:center;position:relative;z-index:6}
+.brand{display:flex;align-items:center;gap:1rem;font-size:1.9rem;font-weight:500;letter-spacing:-.02em}
+.logo{width:3.2rem;height:3.2rem;border-radius:50%;background:#fff;display:grid;place-items:center}
+.links{display:flex;gap:2.7rem;margin-left:8.6rem}
+.links button{font-size:1.12rem;letter-spacing:.08em;text-transform:uppercase;opacity:.9}
+.links button:hover{opacity:1;text-decoration:underline;text-underline-offset:.4rem}
+.right{margin-left:auto;display:flex;gap:.8rem}
+.btn{height:4.2rem;padding:0 1.8rem;font-size:1.3rem;font-weight:500;display:inline-flex;align-items:center;gap:.7rem;white-space:nowrap}
+.btn.out{border:1px solid rgba(255,255,255,.28)}
+.btn.white{background:#fff;color:var(--ink)}
+.btn.black{background:var(--ink);color:#fff;height:4rem}
+.btn:hover{filter:brightness(1.06)}
+/* copy */
+.copy{position:relative;z-index:3;text-align:center;margin-top:5rem;display:flex;flex-direction:column;align-items:center}
+.copy>*{opacity:0;transform:translateY(2rem);animation:rise .8s cubic-bezier(.2,.7,.2,1) forwards}
+.copy>*:nth-child(2){animation-delay:.07s}.copy>*:nth-child(3){animation-delay:.14s}.copy>*:nth-child(4){animation-delay:.21s}
+@keyframes rise{to{opacity:1;transform:none}}
+.badge{height:3.1rem;border:1px solid rgba(255,255,255,.3);border-radius:99rem;display:flex;align-items:center;gap:.9rem;padding:0 1.4rem 0 .4rem;font-size:1.08rem;letter-spacing:.09em}
+.badge i{width:2.3rem;height:2.3rem;border-radius:50%;background:#fff;display:grid;place-items:center}
+h1{font-family:Newsreader,Georgia,serif;font-weight:300;font-size:6.5rem;line-height:.99;letter-spacing:-.05em;margin:2.4rem 0 2rem}
+.sub{font-size:1.42rem;line-height:1.5;color:rgba(255,255,255,.86);max-width:56rem}
+.ctas{display:flex;gap:2.2rem;align-items:center;margin-top:2.6rem}
+.tour{font-size:1.35rem;font-weight:500;opacity:.92}.tour:hover{opacity:1}
+/* dashboard */
+.stage{position:absolute;left:50%;top:50rem;transform:translateX(-50%);perspective:160rem;z-index:3}
+.dash{width:98rem;height:42rem;background:#fff;color:var(--ink);display:flex;box-shadow:0 4rem 8rem -2rem rgba(8,24,110,.55);
+  opacity:0;animation:dashin 1.1s cubic-bezier(.2,.7,.2,1) .25s forwards;transform-style:preserve-3d;will-change:transform}
+@keyframes dashin{from{opacity:0;translate:0 8rem}to{opacity:1;translate:0 0}}
+.side{width:17.5rem;background:#FAFAFB;border-right:1px solid #ECECEF;padding:1.6rem 1.2rem;font-size:1.25rem}
+.side .t{display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:1.45rem;margin-bottom:1.4rem}
+.search{height:3rem;border:1px solid #E4E4E8;border-radius:99rem;display:flex;align-items:center;padding:0 1.1rem;color:#9A9AA3;font-size:1.15rem;justify-content:space-between;margin-bottom:1.8rem}
+.lab{font-size:.95rem;letter-spacing:.12em;color:#9A9AA3;margin:0 0 .8rem .4rem}
+.nl{display:flex;gap:.9rem;align-items:center;padding:.85rem .8rem;color:#45454D}
+.nl.on{background:#EDEDF0;color:var(--ink);font-weight:500}
+.main{flex:1;display:flex;flex-direction:column;min-width:0}
+.top{height:4.9rem;border-bottom:1px solid #ECECEF;display:flex;align-items:center;padding:0 1.6rem;font-size:1.2rem;color:#8A8A93}
+.top b{color:var(--ink);font-weight:500}
+.top .r{margin-left:auto;display:flex;gap:.7rem;align-items:center}
+.ic{width:3rem;height:3rem;border:1px solid #E4E4E8;border-radius:50%;display:grid;place-items:center}
+.ai{height:3rem;padding:0 1.2rem;border-radius:99rem;background:#8B5CF6;color:#fff;display:flex;align-items:center;font-size:1.15rem;gap:.5rem}
+.av{width:3rem;height:3rem;border-radius:50%;background:linear-gradient(135deg,#F4B183,#C9733B);display:grid;place-items:center;color:#fff;font-size:1.1rem;font-weight:600}
+.work{flex:1;position:relative;background:#EFEFF1;background-image:radial-gradient(#C9C9CF 1px,transparent 1.2px);background-size:1.9rem 1.9rem;overflow:hidden}
+.bar{position:absolute;background:#fff;border-radius:1rem;box-shadow:0 1px 3px rgba(0,0,0,.06);display:flex;align-items:center;font-size:1.2rem}
+.titlebar{left:1.4rem;right:1.4rem;top:1.4rem;height:4.4rem;padding:0 1.2rem;gap:1rem}
+.tag{font-size:.9rem;letter-spacing:.1em;background:#EDEDF0;color:#6E6E77;padding:.3rem .7rem;border-radius:.4rem}
+.saved{color:#16A34A;font-size:1.1rem;margin-left:auto}
+.pill{height:3rem;padding:0 1.3rem;border-radius:99rem;display:flex;align-items:center;font-size:1.15rem;border:1px solid #E4E4E8}
+.pill.black{background:var(--ink);color:#fff;border-color:var(--ink)}
+.pill.green{background:#16A34A;border-color:#16A34A;color:#fff}
+.avs{display:flex}.avs span{width:2.5rem;height:2.5rem;border-radius:50%;border:2px solid #fff;margin-left:-.7rem;display:grid;place-items:center;font-size:.9rem;color:#fff;font-weight:600}
+.undo{left:1.4rem;bottom:1.4rem;height:3.4rem;padding:0 1rem;gap:1.2rem}
+.zoom{right:20.8rem;bottom:1.4rem;height:3.4rem;padding:0 1rem;gap:1.2rem}
+.zoom button,.undo button{font-size:1.4rem;color:#45454D;width:2rem}
+.hint{position:absolute;left:50%;bottom:2.2rem;transform:translateX(-50%);font-size:1.15rem;color:#6E6E77;transition:opacity .6s}
+.panel{position:absolute;right:1.4rem;top:7.2rem;bottom:1.4rem;width:18rem;background:#fff;border-radius:1rem;padding:1.4rem;font-size:1.15rem}
+.panel .h{display:flex;align-items:center;gap:.8rem;font-weight:600;font-size:1.35rem;margin-bottom:1.4rem}
+.panel .h i{width:2.6rem;height:2.6rem;border-radius:50%;background:var(--orange);display:grid;place-items:center}
+.field{border:1px solid #E4E4E8;border-radius:.7rem;padding:.9rem 1rem;display:flex;justify-content:space-between;margin:.6rem 0 1.4rem;color:#45454D}
+.panel small{color:#8A8A93;font-size:1.05rem}
+#canvas{position:absolute;inset:0;transform-origin:30% 50%;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+svg.wires{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+svg.wires path{fill:none;stroke:var(--orange);stroke-width:2;stroke-dasharray:6 6;animation:march 1s linear infinite}
+@keyframes march{to{stroke-dashoffset:-24}}
+.node{position:absolute;background:#fff;border-radius:1rem;box-shadow:0 2px 6px rgba(0,0,0,.08);cursor:grab;user-select:none;touch-action:none;transition:box-shadow .2s}
+.node.held{cursor:grabbing;box-shadow:0 0 0 2px #3B82F6,0 1.6rem 3rem -1rem rgba(20,30,80,.35);z-index:4}
+.node .hd{background:#EEE8FD;color:#7C3AED;font-size:1.1rem;font-weight:600;padding:.6rem 1rem;border-radius:1rem 1rem 0 0;display:flex;justify-content:space-between}
+.node .bd{padding:1rem;font-size:1.2rem;width:18rem}
+.node.stop{border-radius:99rem;padding:.7rem 1.3rem .7rem .7rem;display:flex;align-items:center;gap:.8rem;font-size:1.2rem;font-weight:500}
+.node.stop i{width:2.4rem;height:2.4rem;border-radius:50%;background:#EF4444;display:grid;place-items:center}
+/* grass */
+#grass{position:absolute;left:0;width:100%;bottom:0;height:30rem;z-index:2;pointer-events:none}
+.fallback{position:absolute;left:0;right:0;bottom:0;height:22rem;background:linear-gradient(180deg,transparent,#2E8B3E 40%,#1F6E30);z-index:2;display:none}
+/* marquee */
+.marq{position:absolute;left:0;right:0;bottom:3.2rem;z-index:4;overflow:hidden;
+  -webkit-mask:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent);mask:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent)}
+.track{display:flex;gap:7.6rem;width:max-content;animation:mq 36s linear infinite}
+.track span{font-size:2.2rem;font-weight:600;white-space:nowrap;display:flex;align-items:center;gap:.8rem;text-shadow:0 1px 8px rgba(0,40,10,.35)}
+.track span small{font-size:1rem;font-weight:500;letter-spacing:.1em;opacity:.75}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media (max-width:900px){:root{font-size:min(calc(100vw/80),10px)}.links{display:none}.dash{width:74rem}.panel{display:none}.zoom{right:1.4rem}}
+@media (max-width:560px){:root{font-size:calc(100vw/46)}.out{display:none}h1{font-size:4.6rem}.ctas{flex-direction:column;gap:1.2rem}.dash{width:60rem}.stage{left:2rem;transform:none}}
+@media (prefers-reduced-motion:reduce){.track,svg.wires path{animation:none}}
+</style></head>
+<body>
+<section class="hero" id="hero">
+  <nav>
+    <div class="brand"><div class="logo"><svg width="17" height="17" viewBox="0 0 24 24"><path d="M12 21V9m0 0c0-4 3-7 8-7 0 5-3 8-8 7Zm0 3C12 8 9 5 4 5c0 5 3 8 8 7" fill="none" stroke="#1B48E8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>Kisan Smriti</div>
+    <div class="links">
+      <button data-tab="0">Ask</button><button data-tab="1">Advice check</button><button data-tab="2">What farmers ask</button><button data-tab="3">Accuracy</button><button data-tab="4">About</button>
+    </div>
+    <div class="right">
+      <a class="btn out" href="tel:18001801551" target="_top">Kisan helpline 1800-180-1551</a>
+      <button class="btn white" data-go="ask">Ask a question</button>
+    </div>
+  </nav>
+
+  <div class="copy">
+    <div class="badge"><i><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#1B48E8" stroke-width="2.4" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></svg></i>{{RECORDS}} REAL EXPERT ANSWERS · 11 LANGUAGES</div>
+    <h1>Every farming answer,<br>in every Indian language</h1>
+    <p class="sub">Ask in your own words. See how Kisan Call Centre experts already answered the same problem, even if they wrote it in another script. Nothing is generated: every answer is real.</p>
+    <div class="ctas"><button class="btn black" data-go="ask">Ask a question</button><button class="tour" data-tab="4">▷ How it works</button></div>
+  </div>
+
+  <div class="stage"><div class="dash" id="dash">
+    <aside class="side">
+      <div class="t" style="justify-content:flex-end"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9A9AA3" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/></svg></div>
+      <div class="search">Search… <span>⌘ F</span></div>
+      <div class="lab">ARCHIVE</div>
+      <div class="nl">⌂&nbsp; Ask</div><div class="nl on">⇄&nbsp; Match flow</div><div class="nl">⚑&nbsp; Advice check</div><div class="nl">☰&nbsp; Topics</div>
+    </aside>
+    <div class="main">
+      <div class="top">KCC archive / Plant Protection / <b>&nbsp;Wheat</b>
+        <div class="r"><span class="ic">✉</span><span class="ic">🔔︎</span><span class="ai">Param 2 Embedding ✧</span><span class="av">KS</span></div></div>
+      <div class="work" id="work">
+        <div id="canvas">
+          <svg class="wires"><path id="w1"/><path id="w2"/></svg>
+          <div class="node" id="n1" style="left:4rem;top:10.5rem"><div class="hd">Farmer asks <span>⋮</span></div><div class="bd" style="font-family:'Noto Sans Devanagari',Geist">गेहूं में दीमक लग गई है</div></div>
+          <div class="node stop" id="n2" style="left:30rem;top:7rem"><i><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M12 7v6m0 4h.01"/></svg></i>Live price? Send to mandi</div>
+          <div class="node" id="n3" style="left:33rem;top:15rem"><div class="hd">Expert answer <span>⋮</span></div><div class="bd">ਕਣਕ ਵਿੱਚ ਸਿਉਂਕ · Punjabi, 2022</div></div>
+        </div>
+        <div class="bar titlebar"><span>←</span><b style="font-weight:500">Wheat termite question</b><span class="tag">MATCHED</span>
+          <span class="saved" id="saved">⟳ Saved just now</span>
+          <span class="avs"><span style="background:#F59E0B">H</span><span style="background:#10B981">P</span><span style="background:#6366F1">T</span></span>
+          <span style="width:1px;height:2rem;background:#E4E4E8"></span>
+          <button class="pill">Save</button><button class="pill black" id="pub">Publish</button><span>⋮</span></div>
+        <div class="bar undo"><button id="reset" title="Reset">↶</button><button title="Redo">↷</button></div>
+        <div class="bar zoom"><button id="zo">−</button><span id="zl">80%</span><button id="zi">+</button></div>
+        <div class="hint" id="hint">✥ Drag the steps</div>
+        <div class="panel"><div class="h"><i><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="m5 12 5 5 9-10"/></svg></i>Check advice<span style="margin-left:auto;color:#9A9AA3">×</span></div>
+          <small>Safety check</small><div class="field">PPQS banned list ✎</div>
+          <small>Next step</small><div class="field">Show to farmer ⌄</div>
+          <small>Age warning</small><div class="field">Older than 5 years ⌄</div></div>
+      </div>
+    </div>
+  </div></div>
+
+  <canvas id="grass"></canvas><div class="fallback" id="fallback"></div>
+
+  <div class="marq"><div class="track" id="track"></div></div>
+</section>
+<script>
+(() => {
+  const P = window.parent, PD = (() => { try { return P.document } catch (e) { return null } })();
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* fit iframe to content */
+  /* size the iframe (and Streamlit's wrapper) to the hero, whatever the screen width */
+  const fit = () => { try { const h = document.getElementById('hero').offsetHeight + 'px', f = frameElement; if (!f) return;
+    f.style.height = h; f.setAttribute('height', parseInt(h)); let p = f.parentElement;
+    for (let i = 0; i < 2 && p; i++, p = p.parentElement) { if (p.matches('[data-testid="stElementContainer"]')) { p.style.height = h; p.style.flex = '0 0 auto'; } } } catch (e) {} };
+  addEventListener('load', fit); addEventListener('resize', fit); fit(); setTimeout(fit, 300); setTimeout(fit, 1500);
+  if (window.ResizeObserver) new ResizeObserver(fit).observe(document.getElementById('hero'));
+
+  /* links into the Streamlit app: switch tab, then scroll the app's own scroll area */
+  const tabs = () => PD ? PD.querySelectorAll('[role="tablist"] [role="tab"]') : [];
+  const scroller = el => { let s = el && el.parentElement;
+    while (s && s !== PD.body) { const o = getComputedStyle(s).overflowY; if ((o === 'auto' || o === 'scroll') && s.scrollHeight > s.clientHeight + 4) return s; s = s.parentElement; }
+    return PD.scrollingElement || PD.documentElement; };
+  const goTo = (el, offset) => { if (!el) return; const s = scroller(el), top = el.getBoundingClientRect().top - (s === PD.scrollingElement || s === PD.documentElement ? 0 : s.getBoundingClientRect().top);
+    s.scrollTo({top: s.scrollTop + top - offset, behavior: 'smooth'}); };
+  const openTab = i => { const t = tabs()[i]; if (!t) return null; t.click(); return t; };
+  document.querySelectorAll('[data-tab]').forEach(b => b.addEventListener('click', e => {
+    e.preventDefault(); const t = openTab(+b.dataset.tab); setTimeout(() => goTo(t, 24), 80); setTimeout(() => goTo(t, 24), 700);
+  }));
+  document.querySelectorAll('[data-go="ask"]').forEach(b => b.addEventListener('click', e => {
+    e.preventDefault(); openTab(0);
+    setTimeout(() => { const f = PD && PD.querySelector('[data-testid="stForm"]'); if (!f) return; goTo(f, 120);
+      const ta = f.querySelector('textarea'); if (ta) setTimeout(() => ta.focus({preventScroll: true}), 450); }, 80);
+  }));
+
+  /* marquee of scripts */
+  const langs = [['हिन्दी','Hindi'],['ਪੰਜਾਬੀ','Punjabi'],['ગુજરાતી','Gujarati'],['मराठी','Marathi'],['தமிழ்','Tamil'],['తెలుగు','Telugu'],['বাংলা','Bengali'],['ಕನ್ನಡ','Kannada'],['ଓଡ଼ିଆ','Odia'],['English','English'],['Hinglish','Romanised']];
+  const one = langs.map(([a, b]) => `<span>${a}<small>${b.toUpperCase()}</small></span>`).join('');
+  document.getElementById('track').innerHTML = one + one;
+
+  /* pointer (0..1 across the hero) */
+  let mx = .5, my = .5, sx = .5, sy = .5, moved = false;
+  addEventListener('pointermove', e => { mx = e.clientX / innerWidth; my = e.clientY / innerHeight; moved = true; });
+
+  /* dashboard tilt */
+  const dash = document.getElementById('dash'); let rx = 0, ry = 0;
+
+  /* draggable steps */
+  const work = document.getElementById('work'), cv = document.getElementById('canvas');
+  const n = [1, 2, 3].map(i => document.getElementById('n' + i)), home = n.map(e => [e.style.left, e.style.top]);
+  let zoom = .8; const setZoom = z => { zoom = Math.min(1.1, Math.max(.6, Math.round(z * 10) / 10)); cv.style.transform = `scale(${zoom / .8})`; document.getElementById('zl').textContent = Math.round(zoom * 100) + '%'; };
+  const wire = (a, b, el) => {
+    const r = cv.getBoundingClientRect(), s = r.width / cv.offsetWidth, A = a.getBoundingClientRect(), B = b.getBoundingClientRect();
+    const x1 = (A.right - r.left) / s, y1 = (A.top + A.height / 2 - r.top) / s, x2 = (B.left - r.left) / s, y2 = (B.top + B.height / 2 - r.top) / s;
+    const dx = Math.max(40, Math.abs(x2 - x1) / 2);
+    el.setAttribute('d', `M${x1},${y1} C${x1 + dx},${y1} ${x2 - dx},${y2} ${x2},${y2}`);
+  };
+  const wires = () => { wire(n[0], n[1], document.getElementById('w1')); wire(n[0], n[2], document.getElementById('w2')); };
+  let dragged = false;
+  n.forEach(el => {
+    el.addEventListener('pointerdown', e => {
+      e.preventDefault(); el.setPointerCapture(e.pointerId); el.classList.add('held');
+      const s = cv.getBoundingClientRect().width / cv.offsetWidth, ox = e.clientX, oy = e.clientY, l = el.offsetLeft, t = el.offsetTop;
+      const mv = ev => {
+        const x = Math.max(0, Math.min(cv.offsetWidth - el.offsetWidth, l + (ev.clientX - ox) / s));
+        const y = Math.max(60, Math.min(cv.offsetHeight - el.offsetHeight, t + (ev.clientY - oy) / s));
+        el.style.left = x + 'px'; el.style.top = y + 'px'; wires();
+      };
+      const up = () => {
+        el.classList.remove('held'); el.removeEventListener('pointermove', mv); el.removeEventListener('pointerup', up);
+        if (!dragged) { dragged = true; document.getElementById('hint').style.opacity = 0; }
+        const sv = document.getElementById('saved'); sv.textContent = 'Saving…'; sv.style.color = '#8A8A93';
+        setTimeout(() => { sv.textContent = '⟳ Saved just now'; sv.style.color = '#16A34A'; }, 700);
+      };
+      el.addEventListener('pointermove', mv); el.addEventListener('pointerup', up);
+    });
+  });
+  document.getElementById('zi').onclick = () => { setZoom(zoom + .1); setTimeout(wires, 360); };
+  document.getElementById('zo').onclick = () => { setZoom(zoom - .1); setTimeout(wires, 360); };
+  document.getElementById('reset').onclick = () => { n.forEach((e, i) => { e.style.left = home[i][0]; e.style.top = home[i][1]; }); setZoom(.8); setTimeout(wires, 360); };
+  const pub = document.getElementById('pub');
+  pub.onclick = () => { const on = pub.classList.toggle('green'); pub.classList.toggle('black', !on); pub.textContent = on ? 'Published ✓' : 'Publish'; };
+  setZoom(.8); requestAnimationFrame(wires); addEventListener('resize', wires); setTimeout(wires, 1400);
+
+  /* grass: drawn procedurally on a 2D canvas */
+  const g = document.getElementById('grass'), ctx = g.getContext('2d');
+  if (!ctx) { g.style.display = 'none'; document.getElementById('fallback').style.display = 'block'; return; }
+  let W, H, blades = [], dpr;
+  const ridge = (x, k) => {  // three rolling hills, back to front
+    const u = x / W;
+    if (k === 0) return H * (.30 + .07 * Math.sin(u * 5.2 + .6) + .04 * Math.sin(u * 11 + 2));
+    if (k === 1) return H * (.48 + .08 * Math.sin(u * 3.6 + 2.4) + .03 * Math.sin(u * 9.5));
+    return H * (.66 + .06 * Math.sin(u * 4.4 + 4.1) + .025 * Math.sin(u * 13 + 1));
+  };
+  const hillCol = [['#3E9E4A', '#2C7F37'], ['#2F8C3C', '#226B2D'], ['#257A31', '#185A23']];
+  const bladeCol = [['#58B862', '#7CCB6E'], ['#47A852', '#6CBE60'], ['#3A9946', '#5DB255']];
+  const build = () => {
+    dpr = Math.min(devicePixelRatio || 1, 2); W = g.clientWidth; H = g.clientHeight;
+    g.width = W * dpr; g.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    blades = [];
+    const per = Math.round(W * 1.1);
+    for (let k = 0; k < 3; k++) for (let i = 0; i < per; i++) {
+      const x = Math.random() * W, depth = Math.pow(Math.random(), 2.2) * H * .1;
+      blades.push({k, x, y: ridge(x, k) + depth - 2, len: (k + 2) * (5 + Math.random() * 9) * H / 600 * 1.0,
+        ph: Math.random() * 6.28, c: Math.random() < .5 ? 0 : 1, tip: Math.random() < .07 ? (Math.random() < .5 ? '#F3B6CF' : '#F2D27A') : null});
+    }
+  };
+  let t0 = performance.now();
+  const draw = now => {
+    const t = (now - t0) / 1000;
+    sx += (mx - sx) * .06; sy += (my - sy) * .06;
+    // dashboard tilt toward the cursor
+    rx += ((.5 - sy) * 8 - rx) * .08; ry += ((sx - .5) * 9 - ry) * .08;
+    dash.style.transform = `rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg) translateY(${((sy - .5) * 1.2).toFixed(2)}rem)`;
+    // parallax
+    g.style.transform = `translate(${((.5 - sx) * 2.4).toFixed(2)}rem, ${((.5 - sy) * 1).toFixed(2)}rem)`;
+    ctx.clearRect(0, 0, W, H);
+    const idle = .09 * Math.sin(t * .7) + .05 * Math.sin(t * 1.7 + 1);
+    const wind = reduce ? 0 : (sx - .5) * 1.6 + idle;
+    const cx = sx * W;
+    for (let k = 0; k < 3; k++) {
+      // hill body
+      const gr = ctx.createLinearGradient(0, H * .35, 0, H);
+      gr.addColorStop(0, hillCol[k][0]); gr.addColorStop(1, hillCol[k][1]);
+      ctx.fillStyle = gr; ctx.beginPath(); ctx.moveTo(0, H);
+      for (let x = 0; x <= W; x += 12) ctx.lineTo(x, ridge(x, k) + 4);
+      ctx.lineTo(W, H); ctx.closePath(); ctx.fill();
+      // blades, batched by colour
+      for (let c = 0; c < 2; c++) {
+        ctx.strokeStyle = bladeCol[k][c]; ctx.lineWidth = 1.1 + k * .35; ctx.lineCap = 'round'; ctx.beginPath();
+        for (const b of blades) {
+          if (b.k !== k || b.c !== c) continue;
+          const near = Math.exp(-Math.pow((b.x - cx) / (W * .12), 2));
+          const sway = reduce ? .15 : wind + .18 * Math.sin(t * 1.6 + b.ph + b.x * .004) + near * (b.x < cx ? -.5 : .5) * (moved ? 1 : 0);
+          const tx = b.x + sway * b.len * .9, ty = b.y - b.len * (1 - .25 * Math.abs(sway));
+          ctx.moveTo(b.x, b.y); ctx.quadraticCurveTo(b.x + sway * b.len * .2, b.y - b.len * .6, tx, ty);
+          b.tx = tx; b.ty = ty;
+        }
+        ctx.stroke();
+      }
+      for (const b of blades) if (b.k === k && b.tip && b.tx) { ctx.fillStyle = b.tip; ctx.beginPath(); ctx.ellipse(b.tx, b.ty, 1.6 + k * .5, 2.6 + k * .7, 0, 0, 6.29); ctx.fill(); }
+    }
+    if (!reduce) requestAnimationFrame(draw);
+  };
+  build(); addEventListener('resize', build); requestAnimationFrame(draw);
+  if (reduce) { setTimeout(() => requestAnimationFrame(draw), 50); }
+})();
+</script>
+</body></html>

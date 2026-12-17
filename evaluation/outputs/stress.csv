@@ -1,0 +1,132 @@
+﻿set,query,expected_crop,expected_query_type,answer_shown,top_score,options_shown,right_after_one_click,r1_summary,r1_crop,r1_query_type,r1_script,r1_similarity,r1_labels_match,r2_summary,r2_crop,r2_query_type,r2_script,r2_similarity,r2_labels_match,r3_summary,r3_crop,r3_query_type,r3_script,r3_similarity,r3_labels_match,route_query_type,route_crop
+romanised,dhan me tana chedak keet ka ilaj batao,Paddy (Dhan),Plant Protection,True,0.7508,False,False,Dhan ki prajatiya bataye. ......?,Paddy (Dhan),Varieties,Latn,0.7508,False,dhan ki fasal me khad kaise lagaye ?,Paddy (Dhan),Fertilizer Use and Availability,Latn,0.7494,False,dhan me kida lga hai,Paddy (Dhan),Plant Protection,Latn,0.7246,True,Plant Protection,Paddy (Dhan)
+romanised,gehu me kharpatwar kaise khatam kare,Wheat,Weed Management,True,0.7155,False,False,Gahu ko kaise upcharit kare,Wheat,Plant Protection,Latn,0.7133,False,gehu me patti sad rahe hai ?,Wheat,Cultural Practices,Latn,0.7022,False,Pest root control in Bitter Gourd crop..?,Bitter Gourd,Plant Protection,Latn,0.7155,False,Plant Protection,Wheat
+romanised,kapas me safed makhi ka niyantran,Cotton (Kapas),Plant Protection,True,0.7793,True,True,Farmer asked white fly control information of cotton crop,Cotton (Kapas),Plant Protection,Gujr,0.746,True,Ask about white fly control information,Cotton (Kapas),Plant Protection,Gujr,0.7409,True,control of white fly,Cotton (Kapas),Plant Protection,Latn,0.7391,True,Plant Protection,Cotton (Kapas)
+romanised,mirchi ke patte mud rahe hai kya spray kare,Chillies,Plant Protection,True,0.817,False,False,mirch ki pattiya pelly ho rahi hai kya kare keedo ke liye be dawa daal de hai?,Chillies,Plant Protection,Latn,0.817,True,mirch ki patti sikud rahi hai,Chillies,Plant Protection,Latn,0.7916,True,mirch ki pattiyan sookh rahi hai ?,Chillies,Plant Protection,Latn,0.7873,True,Plant Protection,Chillies
+romanised,tamatar me fal chedak keet,Tomato,Plant Protection,True,0.7688,False,False,Tamatar ki fasal me keere lage hai ?,Tomato,Plant Protection,Latn,0.7688,True,tamatar ki varaity bataye.,Tomato,Cultural Practices,Latn,0.7574,False,fruit borer of tomato ?,Tomato,Plant Protection,Latn,0.754,True,Plant Protection,Tomato
+romanised,pm kisan ki kist kab aayegi,,Government Schemes,True,0.8257,False,False,Farmer ask about next installment date of PM Kisan Scheme,Others,Government Schemes,Gujr,0.8257,True,Query about Pm KIsan Samman Nidhi Yojana,Others,Government Schemes,Deva,0.8174,True,Farmer wants know information about PM-Kisan Samman Nidhi yojana?,Others,Government Schemes,Deva,0.8113,True,Government Schemes,Others
+romanised,soyabean me peela mosaic rog ka upay,Soybean (bhat),Plant Protection,True,0.7764,False,False,FARMER ASKED ABOUT ATTACK OF YELLOW MOSAIC VIRUS ON SOYBEAN ?,Soybean (bhat),Plant Protection,Deva,0.7764,True,Farmer want to know information about control of yellow mosaic in soybean crop ?,Soybean (bhat),Plant Protection,Latn,0.75,True,Farmer asked Spotted bollworm problem in SOYBEAN crop,Soybean (bhat),Plant Protection,Gujr,0.74,True,Plant Protection,Black Gram (urd bean)
+romanised,aloo me jhulsa rog ka ilaj,Potato,Plant Protection,True,0.7773,False,False,aloo me jhulsha laga hai?,Potato,Plant Protection,Latn,0.7773,True,Allu mai rog laga hai,Potato,Plant Protection,Latn,0.7467,True,Aaloo ki fasal me pachheti jhulsa ke niyantran ke lie kya kare ...?,Potato,Plant Protection,Deva,0.7363,True,Plant Protection,Potato
+romanised,ganne me khad kitna dena chahiye,Sugarcane (Noble Cane),Nutrient Management,True,0.8243,False,False,ask about blank pod in gram,Bengal Gram (Gram/Chick Pea/Kabuli/Chana),Cultural Practices,Gujr,0.7435,False,ganne me kitni khad dale?,Sunnhemp (Patua),Fertilizer Use and Availability,Latn,0.8243,False,aam ke padh me kitne khad dale?,Mango,Fertilizer Use and Availability,Latn,0.7535,False,Fertilizer Use and Availability,Bengal Gram (Gram/Chick Pea/Kabuli/Chana)
+romanised,pyaz me thrips ka control,Onion,Plant Protection,True,0.8364,False,False,Asked about to control thrips in Chilli,Chillies,Plant Protection,Taml,0.8364,False,Farmer asked Thrips / larvae control information in pea crop,Pea (Vegetable),Plant Protection,Gujr,0.834,False,Ask about thrips control in garlic,Garlic,Plant Protection,Gujr,0.8328,False,Plant Protection,Chillies
+romanised,chana me ukhta rog ki dawa,Bengal Gram (Gram/Chick Pea/Kabuli/Chana),Plant Protection,True,0.7419,False,False,chaNA me phalli chhedak ki dawa bataye,Bengal Gram (Gram/Chick Pea/Kabuli/Chana),Plant Protection,Latn,0.7411,True,Chane ki phasal me uktha rog lag raha hai ?,Bengal Gram (Gram/Chick Pea/Kabuli/Chana),Plant Protection,Deva,0.7247,True,CHANA ME INSECT,Bengal Gram (Gram/Chick Pea/Kabuli/Chana),Plant Protection,Latn,0.715,True,Plant Protection,Bengal Gram (Gram/Chick Pea/Kabuli/Chana)
+romanised,sarso me mahu keet ka ilaj,Mustard,Plant Protection,True,0.7715,False,False,ask about sweet corn in larvae,Maize (Makka),Plant Protection,Gujr,0.7361,False,sarso me mahu lagi hai?,Mustard,Plant Protection,Latn,0.7715,True,attack pest,Mosambi,Plant Protection,Latn,0.737,False,Plant Protection,Maize (Makka)
+romanised,bhindi me peela shira rog,Bhindi(Okra/Ladysfinger),Plant Protection,False,0.687,False,False,,,,,,,,,,,,,,,,,,,,
+romanised,makka me fall armyworm ka niyantran,Maize (Makka),Plant Protection,True,0.7762,True,True,FALL ARMY WORM ON MAIZE ?,Maize (Makka),Plant Protection,Latn,0.7762,True,ASKING ABOUT CONTROL OF FALL ARMYWORM IN MAIZE,Maize (Makka),Plant Protection,Latn,0.7743,True,Farmer asked about control of American army fall worm on maize crop ?,Maize (Makka),Plant Protection,Deva,0.7742,True,Plant Protection,Maize (Makka)
+romanised,baingan me tana aur fal chedak,Brinjal,Plant Protection,True,0.7129,False,False,BAIGAN KA FAL GAL JA RHA HAI?,Brinjal,Plant Protection,Latn,0.7073,True,Dalahan ke fasal me fool aa rha hai sichai kar den kya ?,Bengal Gram (Gram/Chick Pea/Kabuli/Chana),Water Management,Latn,0.7098,False,bhindi me urverko ki matra,Bhindi(Okra/Ladysfinger),Fertilizer Use and Availability,Latn,0.7129,False,Plant Protection,Bengal Gram (Gram/Chick Pea/Kabuli/Chana)
+code_mixed,paddy me stem borer aa gaya hai kya spray kare,Paddy (Dhan),Plant Protection,True,0.8261,False,False,asking about stem borer in paddy,Paddy (Dhan),Plant Protection,Latn,0.8261,True,Asked about stem borer management in paddy nursery,Paddy (Dhan),Plant Protection,Taml,0.8242,True,Asked about stem borer management for Paddy,Paddy (Dhan),Plant Protection,Taml,0.8223,True,Plant Protection,Paddy (Dhan)
+code_mixed,wheat field me weeds bahut hai herbicide batao,Wheat,Weed Management,True,0.8341,True,True,Farmer asked weed control in wheat crop,Wheat,Weed Management,Gujr,0.8341,True,Farmer asked weed control in wheat crop,Wheat,Water Management,Gujr,0.8282,False,farmer want to know information about how to control weeds in wheat?,Wheat,Weed Management,Deva,0.8275,True,Weed Management,Wheat
+code_mixed,cotton me pink bollworm ka attack hai,Cotton (Kapas),Plant Protection,True,0.8424,True,True,FARMER ASKED ABOUT ATTACK OF PINK BOLLWORM ON COTTON ?,Cotton (Kapas),Plant Protection,Deva,0.8424,True,ATTACK OF PINK BOLLWORM ON COTTON ?,Cotton (Kapas),Plant Protection,Latn,0.8327,True,Farmer asked about attack of pink boll worm on cotton ?,Cotton (Kapas),Plant Protection,Deva,0.8323,True,Plant Protection,Cotton (Kapas)
+code_mixed,chilli plant me leaf curl ho raha hai,Chillies,Plant Protection,True,0.8121,False,False,"Chilli which is 2.5 months old crop,the leaves are curling in many plants.What chemical should be sprayed?",Chillies,Plant Protection,Latn,0.8121,True,Leaf curl in chillies crop?,Chillies,Plant Protection,Latn,0.8116,True,Information about of control leaf curl disease chill crop ..?,Chillies,Plant Protection,Deva,0.8044,True,Plant Protection,Chillies
+code_mixed,PM Kisan beneficiary status kaise check kare,,Government Schemes,True,0.8862,False,False,Farmer asked check beneficiary status in pradhan mantri kisan samman nidhi yojna,Others,Government Schemes,Gujr,0.8862,True,Asking about how to check Beneficiary Status in Pradhan Mantri Kisan Samman Nidhi (PM-KISAN),Others,Government Schemes,Taml,0.8791,True,Farmer want to know information about beneficiary status of PM kisan samman nidhi scheme ?,Others,Government Schemes,Deva,0.8724,True,Government Schemes,Others
+code_mixed,tomato me early blight ke liye fungicide,Tomato,Plant Protection,True,0.8738,False,False,Farmer need information regarding control measures of early blight of tomato crop?,Tomato,Plant Protection,Deva,0.8738,True,farmer asked query on early blight management in tomato?,Tomato,Plant Protection,Telu,0.857,True,EARLY BLIGHT MANGEMENT IN TOMATO?,Tomato,Plant Protection,Telu,0.8523,True,Plant Protection,Tomato
+code_mixed,sugarcane me urea ka dose kitna hai,Sugarcane (Noble Cane),Nutrient Management,True,0.8172,True,False,How much quantity of urea and zick put in sugarcane?,Sugarcane (Noble Cane),Fertilizer Use and Availability,Latn,0.8172,False,ganne me kitna urea spray kare ?,Sugarcane (Noble Cane),Fertilizer Use and Availability,Latn,0.8119,False,tell about dose of urea in sugarcane crop?,Sugarcane (Noble Cane),Plant Protection,Latn,0.8005,False,Fertilizer Use and Availability,Sugarcane (Noble Cane)
+code_mixed,onion crop me purple blotch disease,Onion,Plant Protection,True,0.8387,False,False,Query about purple blotch disease management in onion,Onion,Plant Protection,Deva,0.8387,True,Farmer wants information regarding the control of Purple Blotch Disease in Onion crop ?,Onion,Plant Protection,Deva,0.8308,True,PURPLE BLOTCH IN ONION,Onion,Plant Protection,Latn,0.7961,True,Plant Protection,Onion
+code_mixed,mango tree me flowering ke liye spray,Mango,Plant Protection,True,0.8793,False,False,Asking about foliar spray to flower induce in Mango,Mango,Nutrient Management,Taml,0.8793,False,Asked about foliar nutrient spray for mango tree (induce flowering ),Mango,Cultural Practices,Taml,0.8648,False,Asked about methods to induce flowering in mango tree,Mango,Plant Protection,Latn,0.8622,True,Nutrient Management,Mango
+code_mixed,groundnut me tikka disease control,Groundnut (pea nut/mung phalli),Plant Protection,True,0.8774,False,False,TELL ME CONTROL OF TIKKA DISEASE IN GROUNDNUT,Groundnut (pea nut/mung phalli),Cultural Practices,Latn,0.8774,False,ASKED ABOUT TO TIKA DISEASE CONTROL IN GROUNDNUT ?,Groundnut (pea nut/mung phalli),Plant Protection,Deva,0.8405,True,Information about Tikka disease has occurred in groundnut crop.?,Groundnut (pea nut/mung phalli),Plant Protection,Deva,0.8402,True,Plant Protection,Groundnut (pea nut/mung phalli)
+code_mixed,potato me late blight aa gaya,Potato,Plant Protection,True,0.8281,False,False,late blight in potato crop?,Potato,Nutrient Management,Latn,0.8281,False,Information about late blight in potato?,Potato,Plant Protection,Deva,0.8064,True,Late Blight of Potato?,Potato,Nutrient Management,Latn,0.7963,False,Plant Protection,Potato
+code_mixed,soybean field me weed management kaise kare,Soybean (bhat),Weed Management,True,0.8779,True,True,weed management in soybean,Soybean (bhat),Weed Management,Latn,0.8779,True,SOYABEAN WEED MANAGEMENT,Soybean (bhat),Weed Management,Latn,0.8664,True,Farmer want to know information about How to control of weed management in soybean crop?,Soybean (bhat),Weed Management,Deva,0.8581,True,Weed Management,Soybean (bhat)
+code_mixed,brinjal me shoot borer control,Brinjal,Plant Protection,True,0.8793,True,True,Asked about management of shoot borer in brinjal,Brinjal,Plant Protection,Latn,0.8793,True,Shoot borer in brinjal.,Brinjal,Plant Protection,Latn,0.8774,True,ASKING ABOUT CONTROL OF SHOOT BORER IN BRINJAL.,Brinjal,Plant Protection,Latn,0.8756,True,Plant Protection,Brinjal
+code_mixed,maize me zinc deficiency ka solution,Maize (Makka),Nutrient Management,True,0.854,False,False,Information regarding control of zinc deficiency in Maize ?,Maize (Makka),Cultural Practices,Guru,0.8457,False,MANAGEMENT OF ZINC DEFICIENCY,Maize (Makka),Nutrient Management,Telu,0.8286,True,MAIZE ZINC DEFICIENCY MANAGEMENT,Maize (Makka),Nutrient Management,Telu,0.8158,True,Nutrient Management,Paddy (Dhan)
+code_mixed,mustard crop me aphid problem,Mustard,Plant Protection,True,0.8387,True,True,Farmer asked Aphid problem in mustard crop,Mustard,Plant Protection,Gujr,0.8387,True,Aphid problem in mustard crop?,Mustard,Plant Protection,Deva,0.8369,True,Information about Aphid problem in mustard crop...?,Mustard,Plant Protection,Latn,0.8349,True,Plant Protection,Mustard
+hard_negative,weeds in paddy field after transplanting,Paddy (Dhan),Weed Management,True,0.7958,False,False,weed managment,Paddy (Dhan),Weed Management,Latn,0.7958,True,Weed management in Paddy after 21 days of transplanting.,Paddy (Dhan),Weed Management,Latn,0.791,True,WEED MANAGEMENT IN PADDY TRANSPLANTED AFTER 5-6 DAYS CROP,Paddy (Dhan),Plant Protection,Telu,0.7856,False,Weed Management,Paddy (Dhan)
+hard_negative,fertilizer dose for paddy at tillering,Paddy (Dhan),Nutrient Management,True,0.8832,True,True,Fertiliser dose for Paddy at tillering stage,Paddy (Dhan),Nutrient Management,Latn,0.8832,True,Fertiliser dose for paddy at tillering stage,Paddy (Dhan),Plant Protection,Latn,0.8764,False,Fertilizer dose in Paddy field during tillering stage,Paddy (Dhan),Fertilizer Use and Availability,Latn,0.8612,False,Fertilizer Use and Availability,Paddy (Dhan)
+hard_negative,best variety of paddy for late sowing,Paddy (Dhan),Varieties,True,0.8469,False,False,Asked about Suitable sowing season & varieties for Paddy(Late Samba ),Paddy (Dhan),Sowing Time and Weather,Taml,0.8469,False,Paddy late-samba variety,Paddy (Dhan),Cultural Practices,Latn,0.8312,False,Asked about Paddy Late samba varieties yield,Paddy (Dhan),Varieties,Taml,0.822,True,Varieties,Paddy (Dhan)
+hard_negative,herbicide for weeds in wheat,Wheat,Weed Management,True,0.8364,True,True,Weedicide for wheat ?,Wheat,Weed Management,Latn,0.8364,True,weedicicde on wheat?,Wheat,Weed Management,Latn,0.8299,True,weed control in wheat crop ?,Wheat,Weed Management,Deva,0.8243,True,Weed Management,Wheat
+hard_negative,nutrient management in wheat crop,Wheat,Nutrient Management,True,0.8744,True,True,Informatrion regarding nutrient management in wheat crop?,Wheat,Cultural Practices,Guru,0.8744,False,Information about nutrient management in wheat crop?,Wheat,Nutrient Management,Deva,0.867,True,Query about nutrient management in wheat,Wheat,Cultural Practices,Deva,0.8659,False,Nutrient Management,Wheat
+hard_negative,improved variety of wheat seed,Wheat,Varieties,True,0.8345,True,True,Farmer wants to know information about improved varieties of wheat crop,Wheat,Varieties,Deva,0.8345,True,Information regarding improved varieties of wheat?,Wheat,Varieties,Deva,0.8312,True,Information about of improved variety of wheat.... crop......?,Wheat,Fertilizer Use and Availability,Deva,0.8273,False,Varieties,Wheat
+hard_negative,weed control in cotton,Cotton (Kapas),Weed Management,True,0.856,False,False,WEED MANAGEMENT IN COTTON,Cotton (Kapas),Weed Management,Latn,0.856,True,Information regarding how to weeds control in cotton crop ?,Cotton (Kapas),Weed Management,Latn,0.8497,True,TEL ME ABOUT WEED CONTROL IN COOTTON ?,Cotton (Kapas),Weed Management,Deva,0.8453,True,Weed Management,Cotton (Kapas)
+hard_negative,fertilizer schedule for cotton,Cotton (Kapas),Nutrient Management,True,0.8804,False,False,cotton fertilizer schedule:,Cotton (Kapas),Cultural Practices,Latn,0.8804,False,farmer want to know information about fertilizer schedule in cotton?,Cotton (Kapas),Fertilizer Use and Availability,Latn,0.8751,False,asked about fertiliser dose for cotton ?,Cotton (Kapas),Nutrient Management,Latn,0.8566,True,Fertilizer Use and Availability,Cotton (Kapas)
+hard_negative,weed control in soybean,Soybean (bhat),Weed Management,True,0.8775,True,True,weed management in soybean,Soybean (bhat),Weed Management,Latn,0.8775,True,weed management in soybean?,Soybean (bhat),Weed Management,Latn,0.8623,True,weed management in soybean crop ?,Soybean (bhat),Weed Management,Deva,0.8528,True,Weed Management,Soybean (bhat)
+hard_negative,fertilizer for chilli crop,Chillies,Nutrient Management,True,0.8758,False,False,farmer asked about fertilizer spray for chillies crop ?,Chillies,Plant Protection,Deva,0.8758,False,Ask about fertilizer dose in chili crop,Chillies,Fertilizer Use and Availability,Gujr,0.8717,False,Ask about use fertilizer information in Chilly crop,Chillies,Fertilizer Use and Availability,Gujr,0.8676,False,Fertilizer Use and Availability,Chillies
+no_answer,how to renew my passport online,,,False,0.6149,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,which smartphone is best under ten thousand rupees,,,False,0.6598,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,what is the cricket score today,,,False,0.5413,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,how to apply for a driving licence,,,False,0.5989,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,recipe for paneer butter masala,,,False,0.6286,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,how to reset my email password,,,False,0.5683,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,train ticket booking from mumbai to delhi,,,False,0.5715,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,who won the football world cup,,,False,0.4286,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,how to learn python programming,,,False,0.4955,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,best hotel in goa for holidays,,,False,0.4944,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,who won the cricket world cup,,,False,0.4334,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,my UPI payment failed but money was deducted,,,False,0.6471,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,how to update mobile number in aadhaar card,,,False,0.6969,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,train ticket cancellation refund rules,,,False,0.5595,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,best mobile phone under 15000,,,False,0.6718,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,fever and cough medicine for a 5 year old child,,,False,0.6221,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,electricity bill is too high what to do,,,False,0.6592,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,how to apply for driving licence,,,False,0.6036,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,what is the capital of australia,,,False,0.4662,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,gold loan interest rate in sbi,,,False,0.6384,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,how to open a bank account without pan card,,,False,0.6861,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,how to reset my gmail password,,,False,0.5527,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,bus timings from pune to mumbai,,,False,0.5553,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,how to file income tax return,,,False,0.5677,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,symptoms of diabetes in adults,,,False,0.5319,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,how to learn english speaking fast,,,False,0.5348,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,is tomorrow a bank holiday,,,False,0.5895,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,best movie to watch this weekend,,,False,0.506,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,mera bijli ka bill bahut zyada aaya hai,,,False,0.5778,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,aadhaar card me naam kaise badle,,,False,0.6804,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,train ka ticket kaise cancel kare,,,False,0.5906,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,bacche ko bukhar hai kaun si dawai de,,,False,0.7135,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,mobile recharge offer batao,,,False,0.6943,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,सरकारी नौकरी की तैयारी कैसे करें,,,False,0.6295,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,मेरा राशन कार्ड कैसे बनेगा,,,False,0.6875,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,पासपोर्ट के लिए आवेदन कैसे करें,,,False,0.6301,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,बिजली का बिल ऑनलाइन कैसे भरें,,,False,0.6322,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,क्रिकेट मैच का स्कोर क्या है,,,False,0.5638,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,बच्चे को सर्दी खांसी की दवा,,,False,0.6726,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,मोबाइल का पासवर्ड भूल गया,,,False,0.6905,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,पाणी बिल कसे भरायचे,,,False,0.6466,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,माझ्या मुलाला ताप आला आहे,,,False,0.6564,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,आधार कार्ड अपडेट कसे करायचे,,,False,0.7744,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,பஸ் நேரம் என்ன,,,False,0.5873,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,மின்சார கட்டணம் எப்படி செலுத்துவது,,,False,0.6924,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,குழந்தைக்கு காய்ச்சல் மருந்து,,,False,0.7002,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,పాస్‌పోర్ట్ ఎలా దరఖాస్తు చేయాలి,,,False,0.6361,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,సినిమా టికెట్ ఎలా బుక్ చేయాలి,,,False,0.5874,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,ਬਿਜਲੀ ਦਾ ਬਿੱਲ ਕਿਵੇਂ ਭਰੀਏ,,,False,0.6592,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,ਪਾਸਪੋਰਟ ਲਈ ਅਪਲਾਈ ਕਿਵੇਂ ਕਰੀਏ,,,False,0.6535,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,ବିଦ୍ୟୁତ ବିଲ କିପରି ଦେବି,,,False,0.6727,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,বিদ্যুৎ বিল কীভাবে দেব,,,False,0.6574,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,ছেলের জ্বর হয়েছে কী ওষুধ দেব,,,False,0.6572,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,વીજળી બિલ કેવી રીતે ભરવું,,,False,0.6471,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,પાસપોર્ટ માટે અરજી કેવી રીતે કરવી,,,False,0.6316,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,ಮಗುವಿಗೆ ಜ್ವರ ಬಂದಿದೆ ಏನು ಔಷಧಿ,,,False,0.6713,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,how to make chai,,,False,0.6483,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,weather of london today,,,True,0.7436,False,,Give Me Wheather Information ?,Others,Weed Management,Latn,0.7436,,Information Of Weather ?,Others,Government Schemes,Latn,0.732,,Ask about whether information,Others,Government Schemes,Gujr,0.7307,,Weed Management,Others
+no_answer,stock market tips for tomorrow,,,False,0.6446,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,how to lose weight quickly,,,False,0.5584,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,wedding venue booking near me,,,False,0.5743,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,car insurance renewal,,,False,0.6304,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,how to become an ias officer,,,False,0.5459,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,laptop is not turning on,,,False,0.566,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,best shampoo for hair fall,,,False,0.6252,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,football match today,,,False,0.5294,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,how to cook biryani,,,False,0.6183,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,cheap flight to delhi,,,False,0.5361,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,how to write a resume,,,False,0.4909,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,nearest hospital emergency number,,,False,0.6075,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,lpg gas cylinder booking number,,,False,0.5789,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,how to apply for pan card,,,False,0.6911,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,traffic challan payment online,,,False,0.6079,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,home loan emi calculator,,,False,0.5515,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,how to learn coding,,,False,0.5144,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,pm modi speech today,,,False,0.6242,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,song lyrics of latest movie,,,False,0.5004,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,how many days in a leap year,,,False,0.5307,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,how to play guitar,,,False,0.5698,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,pet dog food brand,,,False,0.608,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,wifi not working at home,,,False,0.5722,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,sbi atm card blocked,,,False,0.6361,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,exam result kab aayega,,,False,0.5856,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,naukri ke liye resume kaise banaye,,,False,0.5545,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,shaadi ke liye hall booking,,,False,0.5721,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,petrol ka rate kya hai aaj,,,False,0.6339,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,gas cylinder book kaise kare,,,False,0.5709,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,pan card kaise banaye,,,False,0.6835,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,cricket ka score batao,,,False,0.5868,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,mobile hang ho raha hai,,,False,0.7103,False,,,,,,,,,,,,,,,,,,,,,
+no_answer,english bolna kaise sikhe,,,False,0.6331,False,,,,,,,,,,,,,,,,,,,,,

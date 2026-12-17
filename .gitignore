@@ -1,0 +1,17 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/raw/
+data/cache/
+*.log
+data/index/summary/
+# secrets: only .env.example (names, no values) is committed
+.env.*
+!.env.example
+.streamlit/secrets.toml
+# local tooling
+*.egg-info/
+.DS_Store
+.claude/

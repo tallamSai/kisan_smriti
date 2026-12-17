@@ -1,0 +1,23 @@
+{
+ "model": "param2-embedding",
+ "dim": 1024,
+ "rows": 67474,
+ "eval_queries": 493,
+ "seed": 17,
+ "seconds": 500.0,
+ "model_calls": 114,
+ "built_at": "2026-12-17T04:10:38.323083+00:00",
+ "scripts": {
+  "Latn": 21979,
+  "Deva": 19779,
+  "Taml": 8706,
+  "Gujr": 7647,
+  "Telu": 4859,
+  "Guru": 2498,
+  "Beng": 1930,
+  "Knda": 76
+ },
+ "rows_embedded": 71881,
+ "cleaning": "src/scripts/apply_filters.py: personal-status, weather and contact rules; contacts masked",
+ "build": "scripts/grow_index.py + scripts/snapshot_grown.py"
+}

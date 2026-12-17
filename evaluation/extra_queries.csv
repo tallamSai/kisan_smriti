@@ -1,0 +1,132 @@
+set,query,crop,query_type
+romanised,dhan me tana chedak keet ka ilaj batao,Paddy (Dhan),Plant Protection
+romanised,gehu me kharpatwar kaise khatam kare,Wheat,Weed Management
+romanised,kapas me safed makhi ka niyantran,Cotton (Kapas),Plant Protection
+romanised,mirchi ke patte mud rahe hai kya spray kare,Chillies,Plant Protection
+romanised,tamatar me fal chedak keet,Tomato,Plant Protection
+romanised,pm kisan ki kist kab aayegi,,Government Schemes
+romanised,soyabean me peela mosaic rog ka upay,Soybean (bhat),Plant Protection
+romanised,aloo me jhulsa rog ka ilaj,Potato,Plant Protection
+romanised,ganne me khad kitna dena chahiye,Sugarcane (Noble Cane),Nutrient Management
+romanised,pyaz me thrips ka control,Onion,Plant Protection
+romanised,chana me ukhta rog ki dawa,Bengal Gram (Gram/Chick Pea/Kabuli/Chana),Plant Protection
+romanised,sarso me mahu keet ka ilaj,Mustard,Plant Protection
+romanised,bhindi me peela shira rog,Bhindi(Okra/Ladysfinger),Plant Protection
+romanised,makka me fall armyworm ka niyantran,Maize (Makka),Plant Protection
+romanised,baingan me tana aur fal chedak,Brinjal,Plant Protection
+code_mixed,paddy me stem borer aa gaya hai kya spray kare,Paddy (Dhan),Plant Protection
+code_mixed,wheat field me weeds bahut hai herbicide batao,Wheat,Weed Management
+code_mixed,cotton me pink bollworm ka attack hai,Cotton (Kapas),Plant Protection
+code_mixed,chilli plant me leaf curl ho raha hai,Chillies,Plant Protection
+code_mixed,PM Kisan beneficiary status kaise check kare,,Government Schemes
+code_mixed,tomato me early blight ke liye fungicide,Tomato,Plant Protection
+code_mixed,sugarcane me urea ka dose kitna hai,Sugarcane (Noble Cane),Nutrient Management
+code_mixed,onion crop me purple blotch disease,Onion,Plant Protection
+code_mixed,mango tree me flowering ke liye spray,Mango,Plant Protection
+code_mixed,groundnut me tikka disease control,Groundnut (pea nut/mung phalli),Plant Protection
+code_mixed,potato me late blight aa gaya,Potato,Plant Protection
+code_mixed,soybean field me weed management kaise kare,Soybean (bhat),Weed Management
+code_mixed,brinjal me shoot borer control,Brinjal,Plant Protection
+code_mixed,maize me zinc deficiency ka solution,Maize (Makka),Nutrient Management
+code_mixed,mustard crop me aphid problem,Mustard,Plant Protection
+hard_negative,weeds in paddy field after transplanting,Paddy (Dhan),Weed Management
+hard_negative,fertilizer dose for paddy at tillering,Paddy (Dhan),Nutrient Management
+hard_negative,best variety of paddy for late sowing,Paddy (Dhan),Varieties
+hard_negative,herbicide for weeds in wheat,Wheat,Weed Management
+hard_negative,nutrient management in wheat crop,Wheat,Nutrient Management
+hard_negative,improved variety of wheat seed,Wheat,Varieties
+hard_negative,weed control in cotton,Cotton (Kapas),Weed Management
+hard_negative,fertilizer schedule for cotton,Cotton (Kapas),Nutrient Management
+hard_negative,weed control in soybean,Soybean (bhat),Weed Management
+hard_negative,fertilizer for chilli crop,Chillies,Nutrient Management
+no_answer,how to renew my passport online,,
+no_answer,which smartphone is best under ten thousand rupees,,
+no_answer,what is the cricket score today,,
+no_answer,how to apply for a driving licence,,
+no_answer,recipe for paneer butter masala,,
+no_answer,how to reset my email password,,
+no_answer,train ticket booking from mumbai to delhi,,
+no_answer,who won the football world cup,,
+no_answer,how to learn python programming,,
+no_answer,best hotel in goa for holidays,,
+no_answer,who won the cricket world cup,,
+no_answer,my UPI payment failed but money was deducted,,
+no_answer,how to update mobile number in aadhaar card,,
+no_answer,train ticket cancellation refund rules,,
+no_answer,best mobile phone under 15000,,
+no_answer,fever and cough medicine for a 5 year old child,,
+no_answer,electricity bill is too high what to do,,
+no_answer,how to apply for driving licence,,
+no_answer,what is the capital of australia,,
+no_answer,gold loan interest rate in sbi,,
+no_answer,how to open a bank account without pan card,,
+no_answer,how to reset my gmail password,,
+no_answer,bus timings from pune to mumbai,,
+no_answer,how to file income tax return,,
+no_answer,symptoms of diabetes in adults,,
+no_answer,how to learn english speaking fast,,
+no_answer,is tomorrow a bank holiday,,
+no_answer,best movie to watch this weekend,,
+no_answer,mera bijli ka bill bahut zyada aaya hai,,
+no_answer,aadhaar card me naam kaise badle,,
+no_answer,train ka ticket kaise cancel kare,,
+no_answer,bacche ko bukhar hai kaun si dawai de,,
+no_answer,mobile recharge offer batao,,
+no_answer,सरकारी नौकरी की तैयारी कैसे करें,,
+no_answer,मेरा राशन कार्ड कैसे बनेगा,,
+no_answer,पासपोर्ट के लिए आवेदन कैसे करें,,
+no_answer,बिजली का बिल ऑनलाइन कैसे भरें,,
+no_answer,क्रिकेट मैच का स्कोर क्या है,,
+no_answer,बच्चे को सर्दी खांसी की दवा,,
+no_answer,मोबाइल का पासवर्ड भूल गया,,
+no_answer,पाणी बिल कसे भरायचे,,
+no_answer,माझ्या मुलाला ताप आला आहे,,
+no_answer,आधार कार्ड अपडेट कसे करायचे,,
+no_answer,பஸ் நேரம் என்ன,,
+no_answer,மின்சார கட்டணம் எப்படி செலுத்துவது,,
+no_answer,குழந்தைக்கு காய்ச்சல் மருந்து,,
+no_answer,పాస్‌పోర్ట్ ఎలా దరఖాస్తు చేయాలి,,
+no_answer,సినిమా టికెట్ ఎలా బుక్ చేయాలి,,
+no_answer,ਬਿਜਲੀ ਦਾ ਬਿੱਲ ਕਿਵੇਂ ਭਰੀਏ,,
+no_answer,ਪਾਸਪੋਰਟ ਲਈ ਅਪਲਾਈ ਕਿਵੇਂ ਕਰੀਏ,,
+no_answer,ବିଦ୍ୟୁତ ବିଲ କିପରି ଦେବି,,
+no_answer,বিদ্যুৎ বিল কীভাবে দেব,,
+no_answer,ছেলের জ্বর হয়েছে কী ওষুধ দেব,,
+no_answer,વીજળી બિલ કેવી રીતે ભરવું,,
+no_answer,પાસપોર્ટ માટે અરજી કેવી રીતે કરવી,,
+no_answer,ಮಗುವಿಗೆ ಜ್ವರ ಬಂದಿದೆ ಏನು ಔಷಧಿ,,
+no_answer,how to make chai,,
+no_answer,weather of london today,,
+no_answer,stock market tips for tomorrow,,
+no_answer,how to lose weight quickly,,
+no_answer,wedding venue booking near me,,
+no_answer,car insurance renewal,,
+no_answer,how to become an ias officer,,
+no_answer,laptop is not turning on,,
+no_answer,best shampoo for hair fall,,
+no_answer,football match today,,
+no_answer,how to cook biryani,,
+no_answer,cheap flight to delhi,,
+no_answer,how to write a resume,,
+no_answer,nearest hospital emergency number,,
+no_answer,lpg gas cylinder booking number,,
+no_answer,how to apply for pan card,,
+no_answer,traffic challan payment online,,
+no_answer,home loan emi calculator,,
+no_answer,how to learn coding,,
+no_answer,pm modi speech today,,
+no_answer,song lyrics of latest movie,,
+no_answer,how many days in a leap year,,
+no_answer,how to play guitar,,
+no_answer,pet dog food brand,,
+no_answer,wifi not working at home,,
+no_answer,sbi atm card blocked,,
+no_answer,exam result kab aayega,,
+no_answer,naukri ke liye resume kaise banaye,,
+no_answer,shaadi ke liye hall booking,,
+no_answer,petrol ka rate kya hai aaj,,
+no_answer,gas cylinder book kaise kare,,
+no_answer,pan card kaise banaye,,
+no_answer,cricket ka score batao,,
+no_answer,mobile hang ho raha hai,,
+no_answer,english bolna kaise sikhe,,

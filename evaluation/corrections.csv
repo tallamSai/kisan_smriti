@@ -1,0 +1,13 @@
+query,expected
+"Wheat, not termite, it is yellow rust",yellow rust
+"Wheat, not yellow rust, it is termite",termite
+"Tomato, not fruit borer, it is leaf curl",leaf curl
+"Tomato, not leaf curl, it is fruit borer",fruit borer
+"Mustard, not white rust, it is aphid",aphid
+"Mustard, not aphid, it is white rust",white rust
+"Potato, not late blight, it is early blight",early blight
+"Potato, not early blight, it is late blight",late blight
+"Cotton, not whitefly, it is pink bollworm",pink bollworm
+"Cotton, not pink bollworm, it is whitefly",whitefly
+"gehu me deemak nahi, peela ratua hai",yellow rust
+"गेहूं में दीमक नहीं, पीला रतुआ है",yellow rust

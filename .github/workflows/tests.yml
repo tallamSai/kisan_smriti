@@ -1,0 +1,15 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --python 3.12
+      - run: uv run pytest -q
+      # The committed results must reproduce from the committed vectors.
+      - run: |
+          cp evaluation/results/eval.json /tmp/committed.json
+          OFFLINE=1 PYTHONUTF8=1 uv run python -m evaluation.run
+          uv run python evaluation/check_reproduce.py /tmp/committed.json evaluation/results/eval.json

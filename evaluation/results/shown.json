@@ -1,0 +1,93 @@
+{
+ "off_topic": {
+  "n": 91,
+  "refused": 0.989010989010989
+ },
+ "real_questions": {
+  "app_default": {
+   "n": 139,
+   "answered": 0.920863309352518,
+   "first_card": 0.5323741007194245,
+   "any_of_3": 0.6402877697841727,
+   "any_of_5": 0.6906474820143885,
+   "label_match@5": 0.4589928057553957,
+   "options_shown": 0.2158273381294964,
+   "right_after_one_click": 0.17266187050359713,
+   "right_when_options_shown": 0.8
+  },
+  "before_changes": {
+   "n": 139,
+   "answered": 0.920863309352518,
+   "first_card": 0.5251798561151079,
+   "any_of_3": 0.6187050359712231,
+   "any_of_5": 0.6834532374100719,
+   "label_match@5": 0.4330935251798561
+  },
+  "plain_order": {
+   "n": 139,
+   "answered": 0.920863309352518,
+   "first_card": 0.460431654676259,
+   "any_of_3": 0.6115107913669064,
+   "any_of_5": 0.6834532374100719,
+   "label_match@5": 0.4330935251798561
+  }
+ },
+ "native_questions": {
+  "app_default": {
+   "n": 80,
+   "answered": 0.975,
+   "first_card": 0.725,
+   "any_of_3": 0.85,
+   "any_of_5": 0.875,
+   "label_match@5": 0.625,
+   "options_shown": 0.2375,
+   "right_after_one_click": 0.225,
+   "right_when_options_shown": 0.9473684210526315
+  },
+  "before_changes": {
+   "n": 80,
+   "answered": 0.975,
+   "first_card": 0.6,
+   "any_of_3": 0.7625,
+   "any_of_5": 0.7875,
+   "label_match@5": 0.48
+  },
+  "plain_order": {
+   "n": 80,
+   "answered": 0.975,
+   "first_card": 0.4875,
+   "any_of_3": 0.65,
+   "any_of_5": 0.7,
+   "label_match@5": 0.4475
+  }
+ },
+ "answer_queries": {
+  "app_default": {
+   "n": 353,
+   "answered": 0.9206798866855525,
+   "first_card": 0.3314447592067989,
+   "any_of_3": 0.4702549575070821,
+   "any_of_5": 0.5042492917847026,
+   "label_match@5": 0.27308781869688387,
+   "options_shown": 0.042492917847025496,
+   "right_after_one_click": 0.0226628895184136,
+   "right_when_options_shown": 0.5333333333333333
+  },
+  "before_changes": {
+   "n": 353,
+   "answered": 0.9206798866855525,
+   "first_card": 0.311614730878187,
+   "any_of_3": 0.4475920679886686,
+   "any_of_5": 0.5014164305949008,
+   "label_match@5": 0.2470254957507082
+  },
+  "plain_order": {
+   "n": 353,
+   "answered": 0.9206798866855525,
+   "first_card": 0.29461756373937675,
+   "any_of_3": 0.45042492917847027,
+   "any_of_5": 0.5042492917847026,
+   "label_match@5": 0.2368271954674221
+  }
+ }
+}

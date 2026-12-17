@@ -1,0 +1,1647 @@
+{
+  "metric_notes": "Hit@5 counts queries with a matching label; label_match@5 counts matching slots.",
+  "selected_fusion": [
+    5,
+    0.25
+  ],
+  "fusion": {
+    "None": {
+      "overall": {
+        "n": 199,
+        "first_card": 0.3869346733668342,
+        "any_of_3": 0.4472361809045226,
+        "hit@5": 0.49246231155778897,
+        "label_match@5": 0.2894472361809046,
+        "options_shown": 0.0,
+        "right_after_one_click": 0.0,
+        "right_when_options_shown": null
+      },
+      "cohorts": {
+        "real_calibration": {
+          "n": 59,
+          "first_card": 0.5084745762711864,
+          "any_of_3": 0.5254237288135594,
+          "hit@5": 0.5932203389830508,
+          "label_match@5": 0.4,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "answers_dev": {
+          "n": 140,
+          "first_card": 0.3357142857142857,
+          "any_of_3": 0.4142857142857143,
+          "hit@5": 0.45,
+          "label_match@5": 0.24285714285714285,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        }
+      },
+      "scripts": {
+        "Latn": {
+          "n": 59,
+          "first_card": 0.5084745762711864,
+          "any_of_3": 0.5254237288135594,
+          "hit@5": 0.5932203389830508,
+          "label_match@5": 0.4,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Beng": {
+          "n": 18,
+          "first_card": 0.16666666666666666,
+          "any_of_3": 0.2222222222222222,
+          "hit@5": 0.2222222222222222,
+          "label_match@5": 0.13333333333333333,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Deva": {
+          "n": 18,
+          "first_card": 0.5555555555555556,
+          "any_of_3": 0.6666666666666666,
+          "hit@5": 0.6666666666666666,
+          "label_match@5": 0.36666666666666664,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Gujr": {
+          "n": 18,
+          "first_card": 0.2222222222222222,
+          "any_of_3": 0.3888888888888889,
+          "hit@5": 0.4444444444444444,
+          "label_match@5": 0.24444444444444446,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Guru": {
+          "n": 19,
+          "first_card": 0.3684210526315789,
+          "any_of_3": 0.42105263157894735,
+          "hit@5": 0.42105263157894735,
+          "label_match@5": 0.19999999999999998,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Knda": {
+          "n": 21,
+          "first_card": 0.23809523809523808,
+          "any_of_3": 0.3333333333333333,
+          "hit@5": 0.38095238095238093,
+          "label_match@5": 0.21904761904761907,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Orya": {
+          "n": 18,
+          "first_card": 0.5555555555555556,
+          "any_of_3": 0.5555555555555556,
+          "hit@5": 0.6666666666666666,
+          "label_match@5": 0.4111111111111112,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Taml": {
+          "n": 20,
+          "first_card": 0.3,
+          "any_of_3": 0.3,
+          "hit@5": 0.35,
+          "label_match@5": 0.18,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Telu": {
+          "n": 8,
+          "first_card": 0.25,
+          "any_of_3": 0.5,
+          "hit@5": 0.5,
+          "label_match@5": 0.15000000000000002,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        }
+      }
+    },
+    "(5, 0.25)": {
+      "overall": {
+        "n": 199,
+        "first_card": 0.3869346733668342,
+        "any_of_3": 0.45226130653266333,
+        "hit@5": 0.48743718592964824,
+        "label_match@5": 0.29447236180904535,
+        "options_shown": 0.0,
+        "right_after_one_click": 0.0,
+        "right_when_options_shown": null
+      },
+      "cohorts": {
+        "real_calibration": {
+          "n": 59,
+          "first_card": 0.5084745762711864,
+          "any_of_3": 0.5423728813559322,
+          "hit@5": 0.576271186440678,
+          "label_match@5": 0.4101694915254237,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "answers_dev": {
+          "n": 140,
+          "first_card": 0.3357142857142857,
+          "any_of_3": 0.4142857142857143,
+          "hit@5": 0.45,
+          "label_match@5": 0.2457142857142857,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        }
+      },
+      "scripts": {
+        "Latn": {
+          "n": 59,
+          "first_card": 0.5084745762711864,
+          "any_of_3": 0.5423728813559322,
+          "hit@5": 0.576271186440678,
+          "label_match@5": 0.4101694915254237,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Beng": {
+          "n": 18,
+          "first_card": 0.16666666666666666,
+          "any_of_3": 0.2222222222222222,
+          "hit@5": 0.2222222222222222,
+          "label_match@5": 0.14444444444444446,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Deva": {
+          "n": 18,
+          "first_card": 0.5555555555555556,
+          "any_of_3": 0.6666666666666666,
+          "hit@5": 0.6666666666666666,
+          "label_match@5": 0.36666666666666664,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Gujr": {
+          "n": 18,
+          "first_card": 0.2222222222222222,
+          "any_of_3": 0.3888888888888889,
+          "hit@5": 0.4444444444444444,
+          "label_match@5": 0.24444444444444446,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Guru": {
+          "n": 19,
+          "first_card": 0.3684210526315789,
+          "any_of_3": 0.3684210526315789,
+          "hit@5": 0.42105263157894735,
+          "label_match@5": 0.19999999999999998,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Knda": {
+          "n": 21,
+          "first_card": 0.23809523809523808,
+          "any_of_3": 0.3333333333333333,
+          "hit@5": 0.38095238095238093,
+          "label_match@5": 0.21904761904761907,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Orya": {
+          "n": 18,
+          "first_card": 0.5555555555555556,
+          "any_of_3": 0.6111111111111112,
+          "hit@5": 0.6666666666666666,
+          "label_match@5": 0.4111111111111112,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Taml": {
+          "n": 20,
+          "first_card": 0.3,
+          "any_of_3": 0.3,
+          "hit@5": 0.35,
+          "label_match@5": 0.19,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Telu": {
+          "n": 8,
+          "first_card": 0.25,
+          "any_of_3": 0.5,
+          "hit@5": 0.5,
+          "label_match@5": 0.15000000000000002,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        }
+      }
+    },
+    "(5, 0.5)": {
+      "overall": {
+        "n": 199,
+        "first_card": 0.3869346733668342,
+        "any_of_3": 0.4623115577889447,
+        "hit@5": 0.49246231155778897,
+        "label_match@5": 0.2954773869346735,
+        "options_shown": 0.0,
+        "right_after_one_click": 0.0,
+        "right_when_options_shown": null
+      },
+      "cohorts": {
+        "real_calibration": {
+          "n": 59,
+          "first_card": 0.4915254237288136,
+          "any_of_3": 0.559322033898305,
+          "hit@5": 0.5932203389830508,
+          "label_match@5": 0.41694915254237286,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "answers_dev": {
+          "n": 140,
+          "first_card": 0.34285714285714286,
+          "any_of_3": 0.42142857142857143,
+          "hit@5": 0.45,
+          "label_match@5": 0.24428571428571424,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        }
+      },
+      "scripts": {
+        "Latn": {
+          "n": 59,
+          "first_card": 0.4915254237288136,
+          "any_of_3": 0.559322033898305,
+          "hit@5": 0.5932203389830508,
+          "label_match@5": 0.41694915254237286,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Beng": {
+          "n": 18,
+          "first_card": 0.16666666666666666,
+          "any_of_3": 0.2222222222222222,
+          "hit@5": 0.2222222222222222,
+          "label_match@5": 0.14444444444444446,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Deva": {
+          "n": 18,
+          "first_card": 0.5555555555555556,
+          "any_of_3": 0.6666666666666666,
+          "hit@5": 0.6666666666666666,
+          "label_match@5": 0.36666666666666664,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Gujr": {
+          "n": 18,
+          "first_card": 0.2222222222222222,
+          "any_of_3": 0.3888888888888889,
+          "hit@5": 0.4444444444444444,
+          "label_match@5": 0.24444444444444446,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Guru": {
+          "n": 19,
+          "first_card": 0.3684210526315789,
+          "any_of_3": 0.3684210526315789,
+          "hit@5": 0.42105263157894735,
+          "label_match@5": 0.19999999999999998,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Knda": {
+          "n": 21,
+          "first_card": 0.23809523809523808,
+          "any_of_3": 0.3333333333333333,
+          "hit@5": 0.38095238095238093,
+          "label_match@5": 0.21904761904761907,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Orya": {
+          "n": 18,
+          "first_card": 0.6111111111111112,
+          "any_of_3": 0.6666666666666666,
+          "hit@5": 0.6666666666666666,
+          "label_match@5": 0.38888888888888895,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Taml": {
+          "n": 20,
+          "first_card": 0.3,
+          "any_of_3": 0.3,
+          "hit@5": 0.35,
+          "label_match@5": 0.19,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Telu": {
+          "n": 8,
+          "first_card": 0.25,
+          "any_of_3": 0.5,
+          "hit@5": 0.5,
+          "label_match@5": 0.175,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        }
+      }
+    },
+    "(5, 1)": {
+      "overall": {
+        "n": 199,
+        "first_card": 0.3869346733668342,
+        "any_of_3": 0.4723618090452261,
+        "hit@5": 0.49748743718592964,
+        "label_match@5": 0.2974874371859298,
+        "options_shown": 0.0,
+        "right_after_one_click": 0.0,
+        "right_when_options_shown": null
+      },
+      "cohorts": {
+        "real_calibration": {
+          "n": 59,
+          "first_card": 0.4915254237288136,
+          "any_of_3": 0.576271186440678,
+          "hit@5": 0.5932203389830508,
+          "label_match@5": 0.4271186440677966,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "answers_dev": {
+          "n": 140,
+          "first_card": 0.34285714285714286,
+          "any_of_3": 0.42857142857142855,
+          "hit@5": 0.45714285714285713,
+          "label_match@5": 0.2428571428571428,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        }
+      },
+      "scripts": {
+        "Latn": {
+          "n": 59,
+          "first_card": 0.4915254237288136,
+          "any_of_3": 0.576271186440678,
+          "hit@5": 0.5932203389830508,
+          "label_match@5": 0.4271186440677966,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Beng": {
+          "n": 18,
+          "first_card": 0.16666666666666666,
+          "any_of_3": 0.2222222222222222,
+          "hit@5": 0.2222222222222222,
+          "label_match@5": 0.14444444444444446,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Deva": {
+          "n": 18,
+          "first_card": 0.5555555555555556,
+          "any_of_3": 0.6666666666666666,
+          "hit@5": 0.6666666666666666,
+          "label_match@5": 0.35555555555555557,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Gujr": {
+          "n": 18,
+          "first_card": 0.2222222222222222,
+          "any_of_3": 0.3888888888888889,
+          "hit@5": 0.4444444444444444,
+          "label_match@5": 0.23333333333333334,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Guru": {
+          "n": 19,
+          "first_card": 0.3684210526315789,
+          "any_of_3": 0.3684210526315789,
+          "hit@5": 0.42105263157894735,
+          "label_match@5": 0.19999999999999998,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Knda": {
+          "n": 21,
+          "first_card": 0.23809523809523808,
+          "any_of_3": 0.3333333333333333,
+          "hit@5": 0.38095238095238093,
+          "label_match@5": 0.21904761904761907,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Orya": {
+          "n": 18,
+          "first_card": 0.6111111111111112,
+          "any_of_3": 0.6666666666666666,
+          "hit@5": 0.6666666666666666,
+          "label_match@5": 0.4000000000000001,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Taml": {
+          "n": 20,
+          "first_card": 0.3,
+          "any_of_3": 0.35,
+          "hit@5": 0.4,
+          "label_match@5": 0.19,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Telu": {
+          "n": 8,
+          "first_card": 0.25,
+          "any_of_3": 0.5,
+          "hit@5": 0.5,
+          "label_match@5": 0.175,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        }
+      }
+    },
+    "(15, 0.25)": {
+      "overall": {
+        "n": 199,
+        "first_card": 0.37185929648241206,
+        "any_of_3": 0.4623115577889447,
+        "hit@5": 0.48743718592964824,
+        "label_match@5": 0.2934673366834172,
+        "options_shown": 0.0,
+        "right_after_one_click": 0.0,
+        "right_when_options_shown": null
+      },
+      "cohorts": {
+        "real_calibration": {
+          "n": 59,
+          "first_card": 0.4576271186440678,
+          "any_of_3": 0.559322033898305,
+          "hit@5": 0.576271186440678,
+          "label_match@5": 0.4101694915254237,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "answers_dev": {
+          "n": 140,
+          "first_card": 0.3357142857142857,
+          "any_of_3": 0.42142857142857143,
+          "hit@5": 0.45,
+          "label_match@5": 0.24428571428571424,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        }
+      },
+      "scripts": {
+        "Latn": {
+          "n": 59,
+          "first_card": 0.4576271186440678,
+          "any_of_3": 0.559322033898305,
+          "hit@5": 0.576271186440678,
+          "label_match@5": 0.4101694915254237,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Beng": {
+          "n": 18,
+          "first_card": 0.16666666666666666,
+          "any_of_3": 0.2222222222222222,
+          "hit@5": 0.2222222222222222,
+          "label_match@5": 0.14444444444444446,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Deva": {
+          "n": 18,
+          "first_card": 0.5555555555555556,
+          "any_of_3": 0.6666666666666666,
+          "hit@5": 0.6666666666666666,
+          "label_match@5": 0.36666666666666664,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Gujr": {
+          "n": 18,
+          "first_card": 0.2222222222222222,
+          "any_of_3": 0.3888888888888889,
+          "hit@5": 0.4444444444444444,
+          "label_match@5": 0.24444444444444446,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Guru": {
+          "n": 19,
+          "first_card": 0.3684210526315789,
+          "any_of_3": 0.3684210526315789,
+          "hit@5": 0.42105263157894735,
+          "label_match@5": 0.19999999999999998,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Knda": {
+          "n": 21,
+          "first_card": 0.23809523809523808,
+          "any_of_3": 0.3333333333333333,
+          "hit@5": 0.38095238095238093,
+          "label_match@5": 0.21904761904761907,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Orya": {
+          "n": 18,
+          "first_card": 0.6111111111111112,
+          "any_of_3": 0.6666666666666666,
+          "hit@5": 0.6666666666666666,
+          "label_match@5": 0.38888888888888895,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Taml": {
+          "n": 20,
+          "first_card": 0.25,
+          "any_of_3": 0.3,
+          "hit@5": 0.35,
+          "label_match@5": 0.19,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Telu": {
+          "n": 8,
+          "first_card": 0.25,
+          "any_of_3": 0.5,
+          "hit@5": 0.5,
+          "label_match@5": 0.175,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        }
+      }
+    },
+    "(15, 0.5)": {
+      "overall": {
+        "n": 199,
+        "first_card": 0.3768844221105528,
+        "any_of_3": 0.4623115577889447,
+        "hit@5": 0.49748743718592964,
+        "label_match@5": 0.29849246231155796,
+        "options_shown": 0.0,
+        "right_after_one_click": 0.0,
+        "right_when_options_shown": null
+      },
+      "cohorts": {
+        "real_calibration": {
+          "n": 59,
+          "first_card": 0.4576271186440678,
+          "any_of_3": 0.559322033898305,
+          "hit@5": 0.5932203389830508,
+          "label_match@5": 0.42372881355932196,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "answers_dev": {
+          "n": 140,
+          "first_card": 0.34285714285714286,
+          "any_of_3": 0.42142857142857143,
+          "hit@5": 0.45714285714285713,
+          "label_match@5": 0.24571428571428566,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        }
+      },
+      "scripts": {
+        "Latn": {
+          "n": 59,
+          "first_card": 0.4576271186440678,
+          "any_of_3": 0.559322033898305,
+          "hit@5": 0.5932203389830508,
+          "label_match@5": 0.42372881355932196,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Beng": {
+          "n": 18,
+          "first_card": 0.16666666666666666,
+          "any_of_3": 0.2222222222222222,
+          "hit@5": 0.2222222222222222,
+          "label_match@5": 0.14444444444444446,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Deva": {
+          "n": 18,
+          "first_card": 0.5555555555555556,
+          "any_of_3": 0.6666666666666666,
+          "hit@5": 0.6666666666666666,
+          "label_match@5": 0.36666666666666664,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Gujr": {
+          "n": 18,
+          "first_card": 0.2222222222222222,
+          "any_of_3": 0.3333333333333333,
+          "hit@5": 0.4444444444444444,
+          "label_match@5": 0.23333333333333334,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Guru": {
+          "n": 19,
+          "first_card": 0.3684210526315789,
+          "any_of_3": 0.3684210526315789,
+          "hit@5": 0.42105263157894735,
+          "label_match@5": 0.19999999999999998,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Knda": {
+          "n": 21,
+          "first_card": 0.23809523809523808,
+          "any_of_3": 0.3333333333333333,
+          "hit@5": 0.38095238095238093,
+          "label_match@5": 0.21904761904761907,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Orya": {
+          "n": 18,
+          "first_card": 0.6111111111111112,
+          "any_of_3": 0.6666666666666666,
+          "hit@5": 0.6666666666666666,
+          "label_match@5": 0.4000000000000001,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Taml": {
+          "n": 20,
+          "first_card": 0.3,
+          "any_of_3": 0.35,
+          "hit@5": 0.4,
+          "label_match@5": 0.2,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Telu": {
+          "n": 8,
+          "first_card": 0.25,
+          "any_of_3": 0.5,
+          "hit@5": 0.5,
+          "label_match@5": 0.175,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        }
+      }
+    },
+    "(15, 1)": {
+      "overall": {
+        "n": 199,
+        "first_card": 0.38190954773869346,
+        "any_of_3": 0.46733668341708545,
+        "hit@5": 0.5025125628140703,
+        "label_match@5": 0.2984924623115579,
+        "options_shown": 0.0,
+        "right_after_one_click": 0.0,
+        "right_when_options_shown": null
+      },
+      "cohorts": {
+        "real_calibration": {
+          "n": 59,
+          "first_card": 0.4745762711864407,
+          "any_of_3": 0.576271186440678,
+          "hit@5": 0.5932203389830508,
+          "label_match@5": 0.42372881355932196,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "answers_dev": {
+          "n": 140,
+          "first_card": 0.34285714285714286,
+          "any_of_3": 0.42142857142857143,
+          "hit@5": 0.4642857142857143,
+          "label_match@5": 0.2457142857142856,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        }
+      },
+      "scripts": {
+        "Latn": {
+          "n": 59,
+          "first_card": 0.4745762711864407,
+          "any_of_3": 0.576271186440678,
+          "hit@5": 0.5932203389830508,
+          "label_match@5": 0.42372881355932196,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Beng": {
+          "n": 18,
+          "first_card": 0.16666666666666666,
+          "any_of_3": 0.2222222222222222,
+          "hit@5": 0.2777777777777778,
+          "label_match@5": 0.15555555555555556,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Deva": {
+          "n": 18,
+          "first_card": 0.5555555555555556,
+          "any_of_3": 0.6666666666666666,
+          "hit@5": 0.6666666666666666,
+          "label_match@5": 0.35555555555555557,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Gujr": {
+          "n": 18,
+          "first_card": 0.2222222222222222,
+          "any_of_3": 0.3333333333333333,
+          "hit@5": 0.4444444444444444,
+          "label_match@5": 0.2222222222222222,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Guru": {
+          "n": 19,
+          "first_card": 0.3684210526315789,
+          "any_of_3": 0.3684210526315789,
+          "hit@5": 0.42105263157894735,
+          "label_match@5": 0.19999999999999998,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Knda": {
+          "n": 21,
+          "first_card": 0.23809523809523808,
+          "any_of_3": 0.3333333333333333,
+          "hit@5": 0.38095238095238093,
+          "label_match@5": 0.21904761904761907,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Orya": {
+          "n": 18,
+          "first_card": 0.6111111111111112,
+          "any_of_3": 0.6666666666666666,
+          "hit@5": 0.6666666666666666,
+          "label_match@5": 0.4111111111111112,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Taml": {
+          "n": 20,
+          "first_card": 0.3,
+          "any_of_3": 0.35,
+          "hit@5": 0.4,
+          "label_match@5": 0.2,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Telu": {
+          "n": 8,
+          "first_card": 0.25,
+          "any_of_3": 0.5,
+          "hit@5": 0.5,
+          "label_match@5": 0.175,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        }
+      }
+    },
+    "(30, 0.25)": {
+      "overall": {
+        "n": 199,
+        "first_card": 0.38190954773869346,
+        "any_of_3": 0.4623115577889447,
+        "hit@5": 0.49748743718592964,
+        "label_match@5": 0.2974874371859298,
+        "options_shown": 0.0,
+        "right_after_one_click": 0.0,
+        "right_when_options_shown": null
+      },
+      "cohorts": {
+        "real_calibration": {
+          "n": 59,
+          "first_card": 0.4745762711864407,
+          "any_of_3": 0.559322033898305,
+          "hit@5": 0.5932203389830508,
+          "label_match@5": 0.423728813559322,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "answers_dev": {
+          "n": 140,
+          "first_card": 0.34285714285714286,
+          "any_of_3": 0.42142857142857143,
+          "hit@5": 0.45714285714285713,
+          "label_match@5": 0.24428571428571424,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        }
+      },
+      "scripts": {
+        "Latn": {
+          "n": 59,
+          "first_card": 0.4745762711864407,
+          "any_of_3": 0.559322033898305,
+          "hit@5": 0.5932203389830508,
+          "label_match@5": 0.423728813559322,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Beng": {
+          "n": 18,
+          "first_card": 0.16666666666666666,
+          "any_of_3": 0.2222222222222222,
+          "hit@5": 0.2222222222222222,
+          "label_match@5": 0.13333333333333333,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Deva": {
+          "n": 18,
+          "first_card": 0.5555555555555556,
+          "any_of_3": 0.6666666666666666,
+          "hit@5": 0.6666666666666666,
+          "label_match@5": 0.36666666666666664,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Gujr": {
+          "n": 18,
+          "first_card": 0.2222222222222222,
+          "any_of_3": 0.3333333333333333,
+          "hit@5": 0.4444444444444444,
+          "label_match@5": 0.23333333333333334,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Guru": {
+          "n": 19,
+          "first_card": 0.3684210526315789,
+          "any_of_3": 0.3684210526315789,
+          "hit@5": 0.42105263157894735,
+          "label_match@5": 0.19999999999999998,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Knda": {
+          "n": 21,
+          "first_card": 0.23809523809523808,
+          "any_of_3": 0.3333333333333333,
+          "hit@5": 0.38095238095238093,
+          "label_match@5": 0.21904761904761907,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Orya": {
+          "n": 18,
+          "first_card": 0.6111111111111112,
+          "any_of_3": 0.6666666666666666,
+          "hit@5": 0.6666666666666666,
+          "label_match@5": 0.4000000000000001,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Taml": {
+          "n": 20,
+          "first_card": 0.3,
+          "any_of_3": 0.35,
+          "hit@5": 0.4,
+          "label_match@5": 0.2,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Telu": {
+          "n": 8,
+          "first_card": 0.25,
+          "any_of_3": 0.5,
+          "hit@5": 0.5,
+          "label_match@5": 0.175,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        }
+      }
+    },
+    "(30, 0.5)": {
+      "overall": {
+        "n": 199,
+        "first_card": 0.3768844221105528,
+        "any_of_3": 0.4723618090452261,
+        "hit@5": 0.49748743718592964,
+        "label_match@5": 0.30050251256281424,
+        "options_shown": 0.0,
+        "right_after_one_click": 0.0,
+        "right_when_options_shown": null
+      },
+      "cohorts": {
+        "real_calibration": {
+          "n": 59,
+          "first_card": 0.4576271186440678,
+          "any_of_3": 0.576271186440678,
+          "hit@5": 0.5932203389830508,
+          "label_match@5": 0.4271186440677966,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "answers_dev": {
+          "n": 140,
+          "first_card": 0.34285714285714286,
+          "any_of_3": 0.42857142857142855,
+          "hit@5": 0.45714285714285713,
+          "label_match@5": 0.24714285714285705,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        }
+      },
+      "scripts": {
+        "Latn": {
+          "n": 59,
+          "first_card": 0.4576271186440678,
+          "any_of_3": 0.576271186440678,
+          "hit@5": 0.5932203389830508,
+          "label_match@5": 0.4271186440677966,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Beng": {
+          "n": 18,
+          "first_card": 0.16666666666666666,
+          "any_of_3": 0.2222222222222222,
+          "hit@5": 0.2222222222222222,
+          "label_match@5": 0.14444444444444446,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Deva": {
+          "n": 18,
+          "first_card": 0.5555555555555556,
+          "any_of_3": 0.6666666666666666,
+          "hit@5": 0.6666666666666666,
+          "label_match@5": 0.36666666666666664,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Gujr": {
+          "n": 18,
+          "first_card": 0.2222222222222222,
+          "any_of_3": 0.3333333333333333,
+          "hit@5": 0.4444444444444444,
+          "label_match@5": 0.2222222222222222,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Guru": {
+          "n": 19,
+          "first_card": 0.3684210526315789,
+          "any_of_3": 0.3684210526315789,
+          "hit@5": 0.42105263157894735,
+          "label_match@5": 0.19999999999999998,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Knda": {
+          "n": 21,
+          "first_card": 0.23809523809523808,
+          "any_of_3": 0.3333333333333333,
+          "hit@5": 0.38095238095238093,
+          "label_match@5": 0.21904761904761907,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Orya": {
+          "n": 18,
+          "first_card": 0.6111111111111112,
+          "any_of_3": 0.6666666666666666,
+          "hit@5": 0.6666666666666666,
+          "label_match@5": 0.4111111111111112,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Taml": {
+          "n": 20,
+          "first_card": 0.3,
+          "any_of_3": 0.4,
+          "hit@5": 0.4,
+          "label_match@5": 0.21000000000000002,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Telu": {
+          "n": 8,
+          "first_card": 0.25,
+          "any_of_3": 0.5,
+          "hit@5": 0.5,
+          "label_match@5": 0.175,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        }
+      }
+    },
+    "(30, 1)": {
+      "overall": {
+        "n": 199,
+        "first_card": 0.3768844221105528,
+        "any_of_3": 0.46733668341708545,
+        "hit@5": 0.49748743718592964,
+        "label_match@5": 0.2954773869346735,
+        "options_shown": 0.0,
+        "right_after_one_click": 0.0,
+        "right_when_options_shown": null
+      },
+      "cohorts": {
+        "real_calibration": {
+          "n": 59,
+          "first_card": 0.4745762711864407,
+          "any_of_3": 0.576271186440678,
+          "hit@5": 0.5932203389830508,
+          "label_match@5": 0.4203389830508475,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "answers_dev": {
+          "n": 140,
+          "first_card": 0.3357142857142857,
+          "any_of_3": 0.42142857142857143,
+          "hit@5": 0.45714285714285713,
+          "label_match@5": 0.2428571428571428,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        }
+      },
+      "scripts": {
+        "Latn": {
+          "n": 59,
+          "first_card": 0.4745762711864407,
+          "any_of_3": 0.576271186440678,
+          "hit@5": 0.5932203389830508,
+          "label_match@5": 0.4203389830508475,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Beng": {
+          "n": 18,
+          "first_card": 0.16666666666666666,
+          "any_of_3": 0.2222222222222222,
+          "hit@5": 0.2777777777777778,
+          "label_match@5": 0.15555555555555556,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Deva": {
+          "n": 18,
+          "first_card": 0.5555555555555556,
+          "any_of_3": 0.6666666666666666,
+          "hit@5": 0.6666666666666666,
+          "label_match@5": 0.35555555555555557,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Gujr": {
+          "n": 18,
+          "first_card": 0.2222222222222222,
+          "any_of_3": 0.3333333333333333,
+          "hit@5": 0.3888888888888889,
+          "label_match@5": 0.2111111111111111,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Guru": {
+          "n": 19,
+          "first_card": 0.3684210526315789,
+          "any_of_3": 0.3684210526315789,
+          "hit@5": 0.42105263157894735,
+          "label_match@5": 0.19999999999999998,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Knda": {
+          "n": 21,
+          "first_card": 0.23809523809523808,
+          "any_of_3": 0.2857142857142857,
+          "hit@5": 0.38095238095238093,
+          "label_match@5": 0.21904761904761907,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Orya": {
+          "n": 18,
+          "first_card": 0.5555555555555556,
+          "any_of_3": 0.6666666666666666,
+          "hit@5": 0.6666666666666666,
+          "label_match@5": 0.4111111111111112,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Taml": {
+          "n": 20,
+          "first_card": 0.3,
+          "any_of_3": 0.4,
+          "hit@5": 0.4,
+          "label_match@5": 0.19,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Telu": {
+          "n": 8,
+          "first_card": 0.25,
+          "any_of_3": 0.5,
+          "hit@5": 0.5,
+          "label_match@5": 0.175,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        }
+      }
+    },
+    "(60, 0.25)": {
+      "overall": {
+        "n": 199,
+        "first_card": 0.3768844221105528,
+        "any_of_3": 0.4623115577889447,
+        "hit@5": 0.49748743718592964,
+        "label_match@5": 0.2974874371859298,
+        "options_shown": 0.0,
+        "right_after_one_click": 0.0,
+        "right_when_options_shown": null
+      },
+      "cohorts": {
+        "real_calibration": {
+          "n": 59,
+          "first_card": 0.4745762711864407,
+          "any_of_3": 0.559322033898305,
+          "hit@5": 0.5932203389830508,
+          "label_match@5": 0.423728813559322,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "answers_dev": {
+          "n": 140,
+          "first_card": 0.3357142857142857,
+          "any_of_3": 0.42142857142857143,
+          "hit@5": 0.45714285714285713,
+          "label_match@5": 0.24428571428571424,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        }
+      },
+      "scripts": {
+        "Latn": {
+          "n": 59,
+          "first_card": 0.4745762711864407,
+          "any_of_3": 0.559322033898305,
+          "hit@5": 0.5932203389830508,
+          "label_match@5": 0.423728813559322,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Beng": {
+          "n": 18,
+          "first_card": 0.16666666666666666,
+          "any_of_3": 0.2222222222222222,
+          "hit@5": 0.2222222222222222,
+          "label_match@5": 0.13333333333333333,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Deva": {
+          "n": 18,
+          "first_card": 0.5555555555555556,
+          "any_of_3": 0.6666666666666666,
+          "hit@5": 0.6666666666666666,
+          "label_match@5": 0.36666666666666664,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Gujr": {
+          "n": 18,
+          "first_card": 0.2222222222222222,
+          "any_of_3": 0.3333333333333333,
+          "hit@5": 0.4444444444444444,
+          "label_match@5": 0.2222222222222222,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Guru": {
+          "n": 19,
+          "first_card": 0.3684210526315789,
+          "any_of_3": 0.3684210526315789,
+          "hit@5": 0.42105263157894735,
+          "label_match@5": 0.19999999999999998,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Knda": {
+          "n": 21,
+          "first_card": 0.23809523809523808,
+          "any_of_3": 0.2857142857142857,
+          "hit@5": 0.38095238095238093,
+          "label_match@5": 0.21904761904761907,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Orya": {
+          "n": 18,
+          "first_card": 0.5555555555555556,
+          "any_of_3": 0.6666666666666666,
+          "hit@5": 0.6666666666666666,
+          "label_match@5": 0.4111111111111112,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Taml": {
+          "n": 20,
+          "first_card": 0.3,
+          "any_of_3": 0.4,
+          "hit@5": 0.4,
+          "label_match@5": 0.2,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Telu": {
+          "n": 8,
+          "first_card": 0.25,
+          "any_of_3": 0.5,
+          "hit@5": 0.5,
+          "label_match@5": 0.175,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        }
+      }
+    },
+    "(60, 0.5)": {
+      "overall": {
+        "n": 199,
+        "first_card": 0.3768844221105528,
+        "any_of_3": 0.46733668341708545,
+        "hit@5": 0.49748743718592964,
+        "label_match@5": 0.2964824120603016,
+        "options_shown": 0.0,
+        "right_after_one_click": 0.0,
+        "right_when_options_shown": null
+      },
+      "cohorts": {
+        "real_calibration": {
+          "n": 59,
+          "first_card": 0.4576271186440678,
+          "any_of_3": 0.576271186440678,
+          "hit@5": 0.5932203389830508,
+          "label_match@5": 0.41694915254237286,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "answers_dev": {
+          "n": 140,
+          "first_card": 0.34285714285714286,
+          "any_of_3": 0.42142857142857143,
+          "hit@5": 0.45714285714285713,
+          "label_match@5": 0.24571428571428566,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        }
+      },
+      "scripts": {
+        "Latn": {
+          "n": 59,
+          "first_card": 0.4576271186440678,
+          "any_of_3": 0.576271186440678,
+          "hit@5": 0.5932203389830508,
+          "label_match@5": 0.41694915254237286,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Beng": {
+          "n": 18,
+          "first_card": 0.16666666666666666,
+          "any_of_3": 0.2222222222222222,
+          "hit@5": 0.2777777777777778,
+          "label_match@5": 0.15555555555555556,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Deva": {
+          "n": 18,
+          "first_card": 0.5555555555555556,
+          "any_of_3": 0.6666666666666666,
+          "hit@5": 0.6666666666666666,
+          "label_match@5": 0.36666666666666664,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Gujr": {
+          "n": 18,
+          "first_card": 0.2777777777777778,
+          "any_of_3": 0.3333333333333333,
+          "hit@5": 0.3888888888888889,
+          "label_match@5": 0.2111111111111111,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Guru": {
+          "n": 19,
+          "first_card": 0.3684210526315789,
+          "any_of_3": 0.3684210526315789,
+          "hit@5": 0.42105263157894735,
+          "label_match@5": 0.19999999999999998,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Knda": {
+          "n": 21,
+          "first_card": 0.23809523809523808,
+          "any_of_3": 0.2857142857142857,
+          "hit@5": 0.38095238095238093,
+          "label_match@5": 0.21904761904761907,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Orya": {
+          "n": 18,
+          "first_card": 0.5555555555555556,
+          "any_of_3": 0.6666666666666666,
+          "hit@5": 0.6666666666666666,
+          "label_match@5": 0.4111111111111112,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Taml": {
+          "n": 20,
+          "first_card": 0.3,
+          "any_of_3": 0.4,
+          "hit@5": 0.4,
+          "label_match@5": 0.2,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Telu": {
+          "n": 8,
+          "first_card": 0.25,
+          "any_of_3": 0.5,
+          "hit@5": 0.5,
+          "label_match@5": 0.175,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        }
+      }
+    },
+    "(60, 1)": {
+      "overall": {
+        "n": 199,
+        "first_card": 0.3768844221105528,
+        "any_of_3": 0.46733668341708545,
+        "hit@5": 0.49748743718592964,
+        "label_match@5": 0.2954773869346735,
+        "options_shown": 0.0,
+        "right_after_one_click": 0.0,
+        "right_when_options_shown": null
+      },
+      "cohorts": {
+        "real_calibration": {
+          "n": 59,
+          "first_card": 0.4745762711864407,
+          "any_of_3": 0.576271186440678,
+          "hit@5": 0.5932203389830508,
+          "label_match@5": 0.4169491525423729,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "answers_dev": {
+          "n": 140,
+          "first_card": 0.3357142857142857,
+          "any_of_3": 0.42142857142857143,
+          "hit@5": 0.45714285714285713,
+          "label_match@5": 0.24428571428571424,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        }
+      },
+      "scripts": {
+        "Latn": {
+          "n": 59,
+          "first_card": 0.4745762711864407,
+          "any_of_3": 0.576271186440678,
+          "hit@5": 0.5932203389830508,
+          "label_match@5": 0.4169491525423729,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Beng": {
+          "n": 18,
+          "first_card": 0.16666666666666666,
+          "any_of_3": 0.2777777777777778,
+          "hit@5": 0.2777777777777778,
+          "label_match@5": 0.15555555555555556,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Deva": {
+          "n": 18,
+          "first_card": 0.5555555555555556,
+          "any_of_3": 0.6666666666666666,
+          "hit@5": 0.6666666666666666,
+          "label_match@5": 0.3444444444444445,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Gujr": {
+          "n": 18,
+          "first_card": 0.2777777777777778,
+          "any_of_3": 0.3333333333333333,
+          "hit@5": 0.3888888888888889,
+          "label_match@5": 0.2111111111111111,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Guru": {
+          "n": 19,
+          "first_card": 0.3157894736842105,
+          "any_of_3": 0.3684210526315789,
+          "hit@5": 0.42105263157894735,
+          "label_match@5": 0.19999999999999998,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Knda": {
+          "n": 21,
+          "first_card": 0.23809523809523808,
+          "any_of_3": 0.2857142857142857,
+          "hit@5": 0.38095238095238093,
+          "label_match@5": 0.21904761904761907,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Orya": {
+          "n": 18,
+          "first_card": 0.5555555555555556,
+          "any_of_3": 0.6111111111111112,
+          "hit@5": 0.6666666666666666,
+          "label_match@5": 0.43333333333333335,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Taml": {
+          "n": 20,
+          "first_card": 0.3,
+          "any_of_3": 0.4,
+          "hit@5": 0.4,
+          "label_match@5": 0.19,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        },
+        "Telu": {
+          "n": 8,
+          "first_card": 0.25,
+          "any_of_3": 0.5,
+          "hit@5": 0.5,
+          "label_match@5": 0.175,
+          "options_shown": 0.0,
+          "right_after_one_click": 0.0,
+          "right_when_options_shown": null
+        }
+      }
+    }
+  }
+}

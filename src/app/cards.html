@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Newsreader:opsz,wght@6..72,300;6..72,400&family=Noto+Sans+Devanagari:wght@400;500&family=Noto+Sans+Gurmukhi&display=swap">
+<style>
+:root{--navy:#12319E;--ink:#0B0B0F;font-size:min(calc(100vw/144),11.5px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#fff;overflow:hidden;font-family:Geist,'Noto Sans Devanagari',system-ui,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+section{padding:9.3rem 4.4rem 9rem}
+.tag{display:inline-flex;align-items:center;gap:1rem;background:#F1F1F3;border-radius:99rem;padding:.4rem 1.6rem .4rem .4rem;font-size:1.1rem;letter-spacing:.1em;font-weight:500}
+.tag i{width:3rem;height:3rem;border-radius:50%;background:var(--ink);display:grid;place-items:center}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:4rem;margin:2.6rem 0 4.4rem}
+h2{font-family:Newsreader,Georgia,serif;font-weight:300;font-size:5.4rem;line-height:.98;letter-spacing:-.05em}
+.head p{width:46.8rem;font-size:2.15rem;line-height:1.35;color:#3A3A42;letter-spacing:-.01em}
+.grid{display:grid;grid-template-columns:49.8fr 84.2fr;gap:2.1rem}
+.card{position:relative;height:44.6rem;background:var(--navy);color:#fff;overflow:hidden;
+  background-image:radial-gradient(rgba(255,255,255,.13) 1px,transparent 1.3px);background-size:4rem 4rem;
+  opacity:0;transform:translateY(4rem);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.card.in{opacity:1;transform:none}
+.card.wide{grid-column:1/-1}
+.card .deco{position:absolute;inset:0;pointer-events:none}
+.card canvas.grass{position:absolute;left:-3%;width:106%;bottom:0;height:52%;pointer-events:none;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.card .fade{position:absolute;left:0;right:0;bottom:0;height:30%;background:linear-gradient(transparent,var(--navy));pointer-events:none}
+.txt{position:absolute;z-index:3;text-align:center;left:0;right:0;bottom:3.4rem;padding:0 4rem;pointer-events:none}
+.txt h3{font-size:2.5rem;font-weight:500;letter-spacing:-.02em;margin-bottom:.9rem}
+.txt p{font-size:1.65rem;line-height:1.4;color:rgba(255,255,255,.78);max-width:52rem;margin:0 auto}
+.wide .txt{text-align:left;right:auto;width:36%;left:0;padding-left:4.4rem}
+.wide .txt p{margin:0}
+/* card 1: physics toy */
+.toy{position:absolute;inset:0;z-index:2;touch-action:none}
+.disc{position:absolute;border-radius:50%;background:#fff;display:grid;place-items:center;cursor:grab;box-shadow:0 1.4rem 3rem -1rem rgba(0,0,30,.5);user-select:none}
+.disc:active{cursor:grabbing}
+.rod{position:absolute;height:1.4rem;background:#fff;border-radius:99rem;transform-origin:0 50%}
+.disc b{font-size:1rem;letter-spacing:.1em;position:absolute;bottom:-2.6rem;color:#fff;font-weight:500;white-space:nowrap}
+/* card 2: flow */
+.flow{position:absolute;left:50%;transform:translateX(-50%);top:8rem;display:flex;align-items:center;z-index:2}
+.step{width:21rem;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(6px);padding:1.2rem 1.4rem;transition:transform .35s,background .35s;cursor:default}
+.step:hover,.step.hot{transform:translateY(-.4rem);background:rgba(255,255,255,.22)}
+.step .h{display:flex;justify-content:space-between;font-size:1.15rem;color:rgba(255,255,255,.7);margin-bottom:.6rem}
+.step .b{font-size:1.45rem;font-weight:500}
+.chips{display:flex;gap:.4rem;margin-top:.9rem}.chips span{background:var(--ink);font-size:.95rem;padding:.25rem .6rem;border-radius:.3rem}
+.line{width:4rem;height:2px;background:rgba(255,255,255,.45);position:relative;overflow:hidden}
+.line i{position:absolute;top:-1px;left:-40%;width:40%;height:4px;background:#fff;box-shadow:0 0 8px #fff;opacity:0}
+.line.run i{animation:pulse .8s ease-out}
+@keyframes pulse{0%{left:-40%;opacity:1}100%{left:100%;opacity:1}}
+.cursor{position:absolute;z-index:4;pointer-events:none;display:flex;align-items:flex-start;gap:.3rem;left:0;top:0}
+.cursor .lbl{background:var(--ink);border-radius:99rem;padding:.4rem 1.1rem .4rem .4rem;display:flex;gap:.6rem;align-items:center;font-size:1.15rem;margin-top:1.6rem;white-space:nowrap}
+.cursor .lbl span{width:2.2rem;height:2.2rem;border-radius:50%;background:linear-gradient(135deg,#F4B183,#C9733B);display:grid;place-items:center;font-size:.9rem;font-weight:600}
+/* card 3: chart */
+.chart{position:absolute;right:0;top:0;bottom:0;width:56%;z-index:2;padding:4.4rem 4.4rem 0 0;cursor:crosshair}
+.chart .t{font-size:1.4rem;color:rgba(255,255,255,.75)}
+.chart .big{display:flex;align-items:baseline;gap:1.2rem;margin:.6rem 0 0}
+.chart .big b{font-family:Newsreader,serif;font-weight:300;font-size:6rem;color:#6EE7A0;letter-spacing:-.03em}
+.chart .big span{font-size:1.4rem;color:rgba(255,255,255,.75)}
+.chart svg{position:absolute;left:0;right:4.4rem;bottom:9rem;height:22rem;width:calc(100% - 4.4rem);overflow:visible}
+.pt{position:absolute;width:1.4rem;height:1.4rem;border-radius:50%;background:#FFF4DC;box-shadow:0 0 0 .8rem rgba(255,244,220,.22);transform:translate(-50%,-50%);pointer-events:none}
+.pill{position:absolute;background:#fff;color:var(--ink);border-radius:99rem;padding:.6rem 1.2rem;font-size:1.2rem;font-weight:500;white-space:nowrap;transform:translate(1.6rem,-50%);pointer-events:none}
+.drop{position:absolute;width:0;border-left:1px dashed rgba(255,255,255,.5);pointer-events:none}
+.ks{position:absolute;bottom:5.6rem;font-size:1.05rem;color:rgba(255,255,255,.6);transform:translateX(-50%);letter-spacing:.06em}
+@media (max-width:900px){:root{font-size:min(calc(100vw/80),10px)}.head{flex-direction:column;align-items:flex-start}.grid{grid-template-columns:1fr}.card.wide{grid-column:auto}}
+@media (max-width:560px){:root{font-size:calc(100vw/46)}h2{font-size:4.2rem}.head p{width:auto}.wide .txt{width:auto;right:0}.chart{width:100%;padding-left:4rem}}
+</style></head>
+<body>
+<section id="sec">
+  <div class="tag"><i><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></svg></i>WHO IT HELPS</div>
+  <div class="head"><h2>Answers for<br>every desk in the field</h2>
+    <p>Kisan Smriti matches a question to past expert answers by meaning, so a farmer, an advisor and a supervisor all reach the same trusted record.</p></div>
+  <div class="grid">
+    <div class="card" id="c1">
+      <svg class="deco" viewBox="0 0 500 446" preserveAspectRatio="none"><circle cx="250" cy="170" r="150" fill="none" stroke="rgba(255,255,255,.28)"/><rect x="40" y="40" width="420" height="260" rx="130" fill="none" stroke="rgba(255,255,255,.14)"/></svg>
+      <canvas class="grass"></canvas><div class="fade"></div>
+      <div class="toy" id="toy"><div class="rod" id="rod"></div>
+        <div class="disc" id="d1" style="width:9.6rem;height:9.6rem"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#0B0B0F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5v.2M12 16.5h.01"/></svg><b>QUESTION</b></div>
+        <div class="disc" id="d2" style="width:7.4rem;height:7.4rem"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0B0B0F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V9m0 0c0-4 3-7 8-7 0 5-3 8-8 7Zm0 3C12 8 9 5 4 5c0 5 3 8 8 7"/></svg><b>ANSWER</b></div>
+      </div>
+      <div class="txt"><h3>Farmers</h3><p>Ask in your own words and language, and read what experts already told farmers with the same problem.</p></div>
+    </div>
+    <div class="card" id="c2">
+      <svg class="deco" viewBox="0 0 842 446" preserveAspectRatio="none"><path d="M0 330 Q 420 60 842 300" fill="none" stroke="rgba(255,255,255,.28)"/><rect x="560" y="30" width="250" height="250" rx="125" fill="none" stroke="rgba(255,255,255,.14)"/></svg>
+      <canvas class="grass"></canvas><div class="fade"></div>
+      <div class="flow" id="flow">
+        <div class="step" data-say="any script"><div class="h"><span>Farmer asks</span><span>⋮</span></div><div class="b">गेहूं में दीमक लग गई</div></div>
+        <div class="line"><i></i></div>
+        <div class="step" data-say="same meaning"><div class="h"><span>Param 2 Embedding</span><span>⋮</span></div><div class="b">Matches by meaning</div></div>
+        <div class="line"><i></i></div>
+        <div class="step" data-say="real answer"><div class="h"><span>Expert answer</span><span>⋮</span></div><div class="b" style="font-family:'Noto Sans Gurmukhi',Geist">ਕਣਕ ਵਿੱਚ ਸਿਉਂਕ ਦੀ ਰੋਕਥਾਮ</div>
+          <div class="chips"><span>crop</span><span>state</span><span>script</span><span>date</span></div></div>
+      </div>
+      <div class="cursor" id="cur"><svg width="16" height="18" viewBox="0 0 16 18"><path d="M1 1l13 6-6 2-2 7z" fill="#fff" stroke="#0B0B0F" stroke-width="1.2" stroke-linejoin="round"/></svg><div class="lbl"><span>KC</span><em id="say" style="font-style:normal">same meaning</em></div></div>
+      <div class="txt"><h3>Kisan Call Centre advisors</h3><p>Find how colleagues in other states answered the same problem, whatever script they wrote it in, with crop, state and date shown.</p></div>
+    </div>
+    <div class="card wide" id="c3">
+      <svg class="deco" viewBox="0 0 1360 446" preserveAspectRatio="none"><circle cx="1180" cy="80" r="260" fill="none" stroke="rgba(255,255,255,.2)"/><path d="M0 120 Q 300 20 640 140" fill="none" stroke="rgba(255,255,255,.18)"/></svg>
+      <canvas class="grass"></canvas><div class="fade"></div>
+      <div class="chart" id="chart">
+        <div class="t">Right answer found, Indian-script test questions</div>
+        <div class="big"><b id="pct">{{TOP5}}%</b><span id="plab">within the first 5 answers</span></div>
+        <svg id="svg" preserveAspectRatio="none"><defs><linearGradient id="gf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><path id="area" fill="url(#gf)"/><path id="ln" fill="none" stroke="#fff" stroke-width="1.6"/></svg>
+        <div class="drop" id="drop"></div><div class="pt" id="pt"></div><div class="pill" id="pill"></div>
+        <div id="ks"></div>
+      </div>
+      <div class="txt"><h3>Accuracy you can check</h3><p>Measured on held-out questions in Indian scripts. Off-topic questions are refused {{REFUSED}}% of the time instead of guessed.</p></div>
+    </div>
+  </div>
+</section>
+<script>
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const fit = () => { try { const h = document.getElementById('sec').offsetHeight + 'px', f = frameElement; if (!f) return;
+    f.style.height = h; let p = f.parentElement;
+    for (let i = 0; i < 2 && p; i++, p = p.parentElement) { if (p.matches('[data-testid="stElementContainer"]')) { p.style.height = h; p.style.flex = '0 0 auto'; } } } catch (e) {} };
+  addEventListener('load', fit); addEventListener('resize', fit); fit(); setTimeout(fit, 300); setTimeout(fit, 1500);
+  if (window.ResizeObserver) new ResizeObserver(fit).observe(document.getElementById('sec'));
+  const rem = () => parseFloat(getComputedStyle(document.documentElement).fontSize);
+
+  /* reveal on scroll (the iframe's own viewport is not the page's, so watch the parent) */
+  const cards = [...document.querySelectorAll('.card')];
+  const reveal = () => { let top = 0; try { top = frameElement.getBoundingClientRect().top } catch (e) {}
+    const vh = (() => { try { return parent.innerHeight } catch (e) { return innerHeight } })();
+    cards.forEach(c => { if (top + c.offsetTop < vh * .92) c.classList.add('in'); }); };
+  reveal(); setInterval(reveal, 250);
+
+  /* grass per card, drawn once per frame, shifts against the pointer */
+  const fields = cards.map((c, i) => {
+    const cv = c.querySelector('canvas.grass'), ctx = cv.getContext('2d'), blades = [];
+    let W = 0, H = 0;
+    const build = () => { const d = Math.min(devicePixelRatio || 1, 2); W = cv.clientWidth; H = cv.clientHeight; cv.width = W * d; cv.height = H * d; ctx.setTransform(d, 0, 0, d, 0, 0);
+      blades.length = 0; const tall = i === 2; 
+      for (let k = 0; k < W * (tall ? 1.4 : 1.1); k++) { const x = Math.random() * W, ridge = tall ? H * (.62 + .06 * Math.sin(x / W * 6)) : H * (.42 + .16 * Math.cos((x / W - .5) * 3.1));
+        blades.push({x, y: ridge + Math.pow(Math.random(), 2) * H * .5, l: (tall ? 12 : 14) + Math.random() * (tall ? 16 : 22), p: Math.random() * 6.3, tip: Math.random() < .08}); } };
+    build(); addEventListener('resize', build);
+    c.addEventListener('pointermove', e => { const r = c.getBoundingClientRect(); const dx = (e.clientX - r.left) / r.width - .5, dy = (e.clientY - r.top) / r.height - .5;
+      cv.style.transform = `translate(${(-dx * 1.6).toFixed(2)}rem, ${(-dy * .8).toFixed(2)}rem)`; c._lean = dx; });
+    c.addEventListener('pointerleave', () => { cv.style.transform = ''; c._lean = 0; });
+    return (t) => { ctx.clearRect(0, 0, W, H); const lean = (c._lean || 0) * 1.2 + (i === 2 ? .55 : 0);
+      ctx.fillStyle = '#1D6B3A'; ctx.beginPath(); ctx.moveTo(0, H);
+      for (const b of blades) {} // hill body below
+      for (let x = 0; x <= W; x += 10) { const y = i === 2 ? H * (.64 + .06 * Math.sin(x / W * 6)) : H * (.46 + .16 * Math.cos((x / W - .5) * 3.1)); ctx.lineTo(x, y + 6); }
+      ctx.lineTo(W, H); ctx.fill();
+      ctx.strokeStyle = '#3FA35A'; ctx.lineWidth = 1.3; ctx.lineCap = 'round'; ctx.beginPath();
+      const tips = [];
+      for (const b of blades) { const s = lean + (reduce ? 0 : .16 * Math.sin(t * 1.4 + b.p + b.x * .01)); const tx = b.x + s * b.l, ty = b.y - b.l * (1 - .2 * Math.abs(s));
+        ctx.moveTo(b.x, b.y); ctx.quadraticCurveTo(b.x + s * b.l * .2, b.y - b.l * .6, tx, ty); if (b.tip) tips.push(tx, ty); }
+      ctx.stroke(); ctx.fillStyle = '#F3B6CF';
+      for (let k = 0; k < tips.length; k += 2) { ctx.beginPath(); ctx.ellipse(tips[k], tips[k + 1], 1.8, 3, 0, 0, 6.29); ctx.fill(); } };
+  });
+
+  /* card 1: two discs on a rigid rod, sprung home, attracted to the pointer, can be flung */
+  const toy = document.getElementById('toy'), rodEl = document.getElementById('rod');
+  const D = [document.getElementById('d1'), document.getElementById('d2')].map((el, i) => ({el, x: 0, y: 0, vx: 0, vy: 0, hx: 0, hy: 0, r: i ? 3.7 : 4.8, held: false}));
+  const setHome = () => { const W = toy.clientWidth, R = rem(); D[0].hx = W / 2 - 4.4 * R; D[0].hy = 13 * R; D[1].hx = W / 2 + 4.4 * R; D[1].hy = 13 * R + 8.6 * R;
+    D.forEach(d => { if (!d.x) { d.x = d.hx; d.y = d.hy; } }); };
+  setHome(); addEventListener('resize', setHome);
+  let px = null, py = null;
+  toy.addEventListener('pointermove', e => { const r = toy.getBoundingClientRect(); px = e.clientX - r.left; py = e.clientY - r.top; });
+  toy.addEventListener('pointerleave', () => { px = null; });
+  D.forEach(d => d.el.addEventListener('pointerdown', e => { d.held = true; d.el.setPointerCapture(e.pointerId); }));
+  D.forEach(d => d.el.addEventListener('pointerup', () => { d.held = false; }));
+  const physics = () => {
+    const R = rem(), L = 12.3 * R;
+    D.forEach(d => {
+      if (d.held && px !== null) { d.vx = (px - d.x) * .5; d.vy = (py - d.y) * .5; d.x = px; d.y = py; return; }
+      d.vx += (d.hx - d.x) * .02; d.vy += (d.hy - d.y) * .02;
+      if (px !== null) { const dx = px - d.x, dy = py - d.y, dist = Math.hypot(dx, dy); if (dist < 20 * R && dist > 1) { d.vx += dx / dist * .55; d.vy += dy / dist * .55; } }
+      d.vx *= .9; d.vy *= .9; d.x += d.vx; d.y += d.vy;
+    });
+    // rigid rod constraint
+    const [a, b] = D, dx = b.x - a.x, dy = b.y - a.y, dist = Math.hypot(dx, dy) || 1, diff = (dist - L) / dist;
+    const wa = a.held ? 0 : b.held ? 1 : .5, wb = 1 - wa;
+    a.x += dx * diff * wa; a.y += dy * diff * wa; b.x -= dx * diff * wb; b.y -= dy * diff * wb;
+    D.forEach(d => { d.el.style.left = (d.x - d.el.offsetWidth / 2) + 'px'; d.el.style.top = (d.y - d.el.offsetHeight / 2) + 'px'; });
+    rodEl.style.left = a.x + 'px'; rodEl.style.top = (a.y - rodEl.offsetHeight / 2) + 'px'; rodEl.style.width = Math.hypot(b.x - a.x, b.y - a.y) + 'px';
+    rodEl.style.transform = `rotate(${Math.atan2(b.y - a.y, b.x - a.x)}rad)`;
+  };
+
+  /* card 2: steps, pulses and a following label */
+  const c2 = document.getElementById('c2'), steps = [...document.querySelectorAll('.step')], lines = [...document.querySelectorAll('.line')], cur = document.getElementById('cur'), say = document.getElementById('say');
+  const pulse = l => { l.classList.remove('run'); void l.offsetWidth; l.classList.add('run'); };
+  let hovering = false, cx = 0, cy = 0, tx = 0, ty = 0;
+  steps.forEach((s, i) => s.addEventListener('pointerenter', () => { say.textContent = s.dataset.say; for (let k = 0; k < i; k++) setTimeout(() => pulse(lines[k]), k * 250); }));
+  c2.addEventListener('pointermove', e => { const r = c2.getBoundingClientRect(); hovering = true; tx = e.clientX - r.left; ty = e.clientY - r.top; });
+  c2.addEventListener('pointerleave', () => { hovering = false; say.textContent = steps[1].dataset.say; });
+  let li = 0; setInterval(() => { if (!hovering && !reduce) { pulse(lines[li % 2]); li++; } }, 1400);
+  const restPos = () => { const r = c2.getBoundingClientRect(), s = steps[1].getBoundingClientRect(); return [s.left - r.left + s.width * .7, s.bottom - r.top + 6]; };
+  [cx, cy] = restPos();
+
+  /* card 3: dot riding the measured accuracy curve */
+  const pts = {{CURVE}};  // [k, percent] measured
+  const svg = document.getElementById('svg'), chart = document.getElementById('chart'), pt = document.getElementById('pt'), pill = document.getElementById('pill'), drop = document.getElementById('drop'), pct = document.getElementById('pct'), plab = document.getElementById('plab');
+  let curveX = 1;
+  const layout = () => {
+    const w = svg.clientWidth, h = svg.clientHeight, lo = Math.min(...pts.map(p => p[1])) - 10, hi = 100;
+    const X = k => (k - 1) / 4 * w, Y = v => h - (v - lo) / (hi - lo) * h;
+    let d = `M${X(pts[0][0])},${Y(pts[0][1])}`;
+    for (let i = 1; i < pts.length; i++) { const [k0, v0] = pts[i - 1], [k1, v1] = pts[i], mx = (X(k0) + X(k1)) / 2; d += ` C${mx},${Y(v0)} ${mx},${Y(v1)} ${X(k1)},${Y(v1)}`; }
+    document.getElementById('ln').setAttribute('d', d);
+    document.getElementById('area').setAttribute('d', d + ` L${w},${h} L0,${h} Z`);
+    const ks = document.getElementById('ks'); ks.innerHTML = '';
+    pts.forEach(([k]) => { const s = document.createElement('div'); s.className = 'ks'; s.textContent = k === 1 ? 'FIRST ANSWER' : `TOP ${k}`; s.style.left = (off()[0] + X(k)) + 'px'; if (k === pts[0][0]) s.style.transform = 'none'; if (k === pts[pts.length - 1][0]) s.style.transform = 'translateX(-100%)'; ks.appendChild(s); });
+    return {X, Y, w, h};
+  };
+  const off = () => { const a = svg.getBoundingClientRect(), b = chart.getBoundingClientRect(); return [a.left - b.left, a.top - b.top]; };
+  let geo = layout(); addEventListener('resize', () => { geo = layout(); });
+  const valAt = k => { for (let i = 1; i < pts.length; i++) if (k <= pts[i][0]) { const [k0, v0] = pts[i - 1], [k1, v1] = pts[i]; const u = (k - k0) / (k1 - k0), e = u * u * (3 - 2 * u); return v0 + (v1 - v0) * e; } return pts[pts.length - 1][1]; };
+  let target = 5;
+  chart.addEventListener('pointermove', e => { const r = svg.getBoundingClientRect(); target = 1 + Math.max(0, Math.min(1, (e.clientX - r.left) / r.width)) * 4; });
+  chart.addEventListener('pointerleave', () => { target = 5; });
+  let k3 = 5;
+  const chartFrame = () => {
+    k3 += (target - k3) * .15; const [ox, oy] = off(), v = valAt(k3), x = ox + geo.X(k3), y = oy + geo.Y(v);
+    pt.style.left = x + 'px'; pt.style.top = y + 'px'; pill.style.left = x + 'px'; pill.style.top = y + 'px';
+    pill.style.transform = x > chart.clientWidth - 18 * rem() ? 'translate(calc(-100% - 1.6rem), -50%)' : 'translate(1.6rem, -50%)';
+    drop.style.left = x + 'px'; drop.style.top = y + 'px'; drop.style.height = (oy + geo.h - y) + 'px';
+    const near = pts.reduce((a, b) => Math.abs(b[0] - k3) < Math.abs(a[0] - k3) ? b : a);
+    const exact = Math.abs(near[0] - k3) < .25;
+    pill.textContent = exact ? `${near[1].toFixed(1)}% · ${near[0] === 1 ? 'first answer' : 'top ' + near[0]}` : `≈ ${v.toFixed(0)}%`;
+    if (exact) { pct.textContent = near[1].toFixed(1) + '%'; plab.textContent = near[0] === 1 ? 'right in the first answer' : `within the first ${near[0]} answers`; }
+  };
+
+  let t0 = performance.now();
+  const loop = now => {
+    const t = (now - t0) / 1000;
+    fields.forEach(f => f(t)); physics(); chartFrame();
+    const [rx, ry] = hovering ? [tx, ty] : restPos(); cx += (rx - cx) * .12; cy += (ry - cy) * .12;
+    cur.style.transform = `translate(${cx}px, ${cy}px)`;
+    requestAnimationFrame(loop);
+  };
+  requestAnimationFrame(loop);
+})();
+</script>
+</body></html>

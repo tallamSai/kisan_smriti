@@ -1,0 +1,13 @@
+{
+ "abstain_below": 0.695,
+ "min_support": 6,
+ "dup_threshold": 0.95,
+ "centre": false,
+ "label_boost": 0.0,
+ "high_match": 0.8442,
+ "use_crop_aliases": true,
+ "problem_options": {
+  "threshold": 0.9,
+  "margin": 0.02
+ }
+}

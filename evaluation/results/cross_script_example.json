@@ -1,0 +1,21 @@
+{
+  "query": "పత్తిలో గులాబీ రంగు పురుగు",
+  "top_two_cards": [
+    {
+      "rid": "kcc-113234",
+      "QueryText": "Farmer asked Pink ballworm problem in cotton crop",
+      "StateName": "GUJARAT",
+      "DistrictName": "BHAVNAGAR",
+      "CreatedOn": "2023-11-02T16:00:26.727",
+      "ans_script": "Gujr"
+    },
+    {
+      "rid": "kcc-121861",
+      "QueryText": "Ask about pink ball warm moth problem in cotton",
+      "StateName": "GUJARAT",
+      "DistrictName": "AMRELI",
+      "CreatedOn": "2020-07-26T19:06:51.59",
+      "ans_script": "Gujr"
+    }
+  ]
+}
